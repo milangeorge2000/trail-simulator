@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+outputs/reports/*.txt
+outputs/code/*.pkl
+outputs/models/*.joblib
