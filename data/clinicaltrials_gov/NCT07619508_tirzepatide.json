@@ -1,0 +1,335 @@
+﻿{
+    "protocolSection":  {
+                            "identificationModule":  {
+                                                         "nctId":  "NCT07619508",
+                                                         "orgStudyIdInfo":  {
+                                                                                "id":  "2018P002966-TIRZSEMA-MMO"
+                                                                            },
+                                                         "organization":  {
+                                                                              "fullName":  "Brigham and Women\u0027s Hospital",
+                                                                              "class":  "OTHER"
+                                                                          },
+                                                         "briefTitle":  "Tirzepatide vs Semaglutide in Individuals at Cardiovascular Risk But Without Diabetes.",
+                                                         "officialTitle":  "Comparative Effectiveness of Tirzepatide and Semaglutide in Patients at Cardiovascular Risk With Overweight or Obesity But Without Diabetes"
+                                                     },
+                            "statusModule":  {
+                                                 "statusVerifiedDate":  "2026-05",
+                                                 "overallStatus":  "COMPLETED",
+                                                 "expandedAccessInfo":  {
+                                                                            "hasExpandedAccess":  false
+                                                                        },
+                                                 "startDateStruct":  {
+                                                                         "date":  "2026-02-10",
+                                                                         "type":  "ACTUAL"
+                                                                     },
+                                                 "primaryCompletionDateStruct":  {
+                                                                                     "date":  "2026-06-01",
+                                                                                     "type":  "ACTUAL"
+                                                                                 },
+                                                 "completionDateStruct":  {
+                                                                              "date":  "2026-06-01",
+                                                                              "type":  "ACTUAL"
+                                                                          },
+                                                 "studyFirstSubmitDate":  "2026-05-23",
+                                                 "studyFirstSubmitQcDate":  "2026-05-23",
+                                                 "studyFirstPostDateStruct":  {
+                                                                                  "date":  "2026-06-02",
+                                                                                  "type":  "ACTUAL"
+                                                                              },
+                                                 "lastUpdateSubmitDate":  "2026-07-08",
+                                                 "lastUpdatePostDateStruct":  {
+                                                                                  "date":  "2026-07-09",
+                                                                                  "type":  "ACTUAL"
+                                                                              }
+                                             },
+                            "sponsorCollaboratorsModule":  {
+                                                               "responsibleParty":  {
+                                                                                        "type":  "PRINCIPAL_INVESTIGATOR",
+                                                                                        "investigatorFullName":  "Shirley Vichy Wang",
+                                                                                        "investigatorTitle":  "Associate Professor",
+                                                                                        "investigatorAffiliation":  "Brigham and Women\u0027s Hospital"
+                                                                                    },
+                                                               "leadSponsor":  {
+                                                                                   "name":  "Brigham and Women\u0027s Hospital",
+                                                                                   "class":  "OTHER"
+                                                                               }
+                                                           },
+                            "oversightModule":  {
+                                                    "oversightHasDmc":  false,
+                                                    "isFdaRegulatedDrug":  true,
+                                                    "isFdaRegulatedDevice":  false,
+                                                    "isUsExport":  false
+                                                },
+                            "descriptionModule":  {
+                                                      "briefSummary":  "Investigators are building an empirical evidence base for real world data through large-scale emulation of randomized controlled trials. The investigators\u0027 goal is to understand for what types of clinical questions real world data analyses can be conducted with confidence and how to implement such studies.",
+                                                      "detailedDescription":  "This is a non-randomized, non-interventional study that is part of the Randomized Controlled Trials Duplicated Using Prospective Longitudinal Insurance Claims: Applying Techniques of Epidemiology (RCT-DUPLICATE) initiative (www.rctduplicate.org) of the Brigham and Women\u0027s Hospital, Harvard Medical School. It is intended to assess the comparative effectiveness of tirzepatide vs semaglutide on cardiovascular outcomes among patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.\n\nThe SELECT trial (NCT03574597) demonstrated that semaglutide reduces major adverse cardiovascular events in individuals with established cardiovascular disease and overweight or obesity but without diabetes. Whether tirzepatide provides similar cardiovascular benefit in patients without diabetes is being evaluated in the ongoing placebo-controlled SURMOUNT-MMO trial (NCT05556512), with results expected in late 2027. Although SURMOUNT-MMO will assess the cardiovascular efficacy of tirzepatide in individuals without diabetes, evidence to inform treatment choices among available incretin-based therapies in clinical practice is urgently needed. Therefore, this study examines the comparative effectiveness of tirzepatide vs semaglutide among patients at cardiovascular risk with overweight or obesity but without diabetes in clinical practice.\n\nAlthough many features of the target trial cannot be directly replicated in healthcare claims, key design features, including outcomes, exposures, and inclusion/exclusion criteria, were selected to proxy those features from the target trial. Randomization cannot be achieved in healthcare claims data but was proxied through a statistical balancing of measured covariates according to standard practice.\n\nThe database study will be a new-user active-comparative study, conducted using 3 national United States claims databases, where we compare the effect of tirzepatide vs semaglutide on the composite end point of all-cause mortality, myocardial infarction, or stroke. Clinical guidelines during the study period recommended both tirzepatide and semaglutide for the same indications of glucose lowering and weight reduction."
+                                                  },
+                            "conditionsModule":  {
+                                                     "conditions":  [
+                                                                        "Obesity",
+                                                                        "Overweight"
+                                                                    ]
+                                                 },
+                            "designModule":  {
+                                                 "studyType":  "OBSERVATIONAL",
+                                                 "patientRegistry":  false,
+                                                 "designInfo":  {
+                                                                    "observationalModel":  "COHORT",
+                                                                    "timePerspective":  "RETROSPECTIVE"
+                                                                },
+                                                 "enrollmentInfo":  {
+                                                                        "count":  100000,
+                                                                        "type":  "ACTUAL"
+                                                                    }
+                                             },
+                            "armsInterventionsModule":  {
+                                                            "armGroups":  [
+                                                                              {
+                                                                                  "label":  "Tirzepatide",
+                                                                                  "description":  "Exposure group",
+                                                                                  "interventionNames":  [
+                                                                                                            "Drug: Tirzepatide"
+                                                                                                        ]
+                                                                              },
+                                                                              {
+                                                                                  "label":  "Injectable semaglutide",
+                                                                                  "description":  "Reference group",
+                                                                                  "interventionNames":  [
+                                                                                                            "Drug: Semaglutide"
+                                                                                                        ]
+                                                                              }
+                                                                          ],
+                                                            "interventions":  [
+                                                                                  {
+                                                                                      "type":  "DRUG",
+                                                                                      "name":  "Tirzepatide",
+                                                                                      "description":  "Initiation of tirzepatide described in electronic health records is used as the exposure.",
+                                                                                      "armGroupLabels":  [
+                                                                                                             "Tirzepatide"
+                                                                                                         ]
+                                                                                  },
+                                                                                  {
+                                                                                      "type":  "DRUG",
+                                                                                      "name":  "Semaglutide",
+                                                                                      "description":  "Initiation of injectable semaglutide described in electronic health records is used as the reference.",
+                                                                                      "armGroupLabels":  [
+                                                                                                             "Injectable semaglutide"
+                                                                                                         ]
+                                                                                  }
+                                                                              ]
+                                                        },
+                            "outcomesModule":  {
+                                                   "primaryOutcomes":  [
+                                                                           {
+                                                                               "measure":  "Composite of all-cause mortality, myocardial infarction, or stroke.",
+                                                                               "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the composite of death, myocardial infarction, or stroke in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                               "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                           }
+                                                                       ],
+                                                   "secondaryOutcomes":  [
+                                                                             {
+                                                                                 "measure":  "Individual components of the primary endpoint, i.e., all-cause mortality, myocardial infarction, or stroke",
+                                                                                 "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the individual components of the primary endpoint, i.e., death, myocardial infarction, or stroke in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                                 "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Composite of myocardial infarction, stroke, hospitalization for unstable angina, coronary revascularization, or hospitalization for heart failure",
+                                                                                 "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the composite of myocardial infarction, stroke, hospitalization for unstable angina, coronary revascularization, or hospitalization for heart failure in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                                 "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Hospitalization for heart failure",
+                                                                                 "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the occurrence of heart failure hospitalizations in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                                 "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Hospitalization for unstable angina",
+                                                                                 "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the occurrence of hospitalizations for unstable angina in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                                 "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Coronary revascularization",
+                                                                                 "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the occurrence of coronary revascularization in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                                 "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                             }
+                                                                         ],
+                                                   "otherOutcomes":  [
+                                                                         {
+                                                                             "measure":  "Urinary tract infections",
+                                                                             "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the safety outcome of urinary tract infections in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                             "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                         },
+                                                                         {
+                                                                             "measure":  "Serious infections",
+                                                                             "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the safety outcome of serious infections in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                             "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                         },
+                                                                         {
+                                                                             "measure":  "Gastrointestinal adverse events",
+                                                                             "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the safety outcome of gastrointestinal adverse events in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                             "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                         },
+                                                                         {
+                                                                             "measure":  "Hernia",
+                                                                             "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the negative control outcome of hernia in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                             "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                         },
+                                                                         {
+                                                                             "measure":  "Lumbar radiculopathy",
+                                                                             "description":  "To evaluate the comparative effect of tirzepatide vs injectable semaglutide on the negative control outcome of lumbar radiculopathy in patients at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice.",
+                                                                             "timeFrame":  "1 day after prescription fill of exposure or comparator until outcome, end of data, end of study period, death, discontinuation (45 day grace, risk-window), nursing home admission, augmentation/additional exposure or switch to comparator or other GLP1-RA"
+                                                                         }
+                                                                     ]
+                                               },
+                            "eligibilityModule":  {
+                                                      "eligibilityCriteria":  "Study period:\n\nOptum: Eligible cohort entry period between May 13, 2022 to November 30, 2025. MarketScan: Eligible cohort entry period between May 13, 2022 to September 30, 2023.\n\nMedicare: Eligible cohort entry period between May 13, 2022 to September 30, 2024.\n\nInclusion Criteria:\n\n* Men or women aged 18 years or older\n* History of myocardial infarction, stroke, any surgical or percutaneous revascularization procedure\n* Use of antihypertensive or lipid-lowering drugs\n* Coronary, carotid, or peripheral artery disease\n* BMI greater than or equal to 25.0 mg/m2\n\nExclusion Criteria:\n\n* Medullary thyroid carcinoma\n* MEN syndrome type 2\n* Malignancy\n* Type 1 diabetes\n* Type 2 diabetes\n* Secondary diabetes\n* End-stage renal disease or dialysis\n* Pregnancy\n* History of bariatric surgery\n* Prior use of pramlintide or any GLP-1-RA, except tirzepatide or semaglutide\n* Cardiovascular event or intervention in the last 7 days",
+                                                      "healthyVolunteers":  false,
+                                                      "sex":  "ALL",
+                                                      "minimumAge":  "18 Years",
+                                                      "stdAges":  [
+                                                                      "ADULT",
+                                                                      "OLDER_ADULT"
+                                                                  ],
+                                                      "studyPopulation":  "Individuals aged 18 years or older at cardiovascular risk with overweight or obesity but without diabetes treated in clinical practice",
+                                                      "samplingMethod":  "NON_PROBABILITY_SAMPLE"
+                                                  },
+                            "contactsLocationsModule":  {
+                                                            "overallOfficials":  [
+                                                                                     {
+                                                                                         "name":  "Shirley Wang, PhD, ScM",
+                                                                                         "affiliation":  "Brigham and Women\u0027s Hospital",
+                                                                                         "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Nils KrÃ¼ger, MD",
+                                                                                         "affiliation":  "Brigham and Women\u0027s Hospital",
+                                                                                         "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                     }
+                                                                                 ],
+                                                            "locations":  [
+                                                                              {
+                                                                                  "facility":  "Brigham and Women\u0027s Hospital",
+                                                                                  "city":  "Boston",
+                                                                                  "state":  "Massachusetts",
+                                                                                  "zip":  "02120",
+                                                                                  "country":  "United States",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.35843,
+                                                                                                   "lon":  -71.05977
+                                                                                               }
+                                                                              }
+                                                                          ]
+                                                        }
+                        },
+    "documentSection":  {
+                            "largeDocumentModule":  {
+                                                        "largeDocs":  [
+                                                                          {
+                                                                              "typeAbbrev":  "Prot",
+                                                                              "hasProtocol":  true,
+                                                                              "hasSap":  false,
+                                                                              "hasIcf":  false,
+                                                                              "label":  "Study Protocol",
+                                                                              "date":  "2026-05-21",
+                                                                              "uploadDate":  "2026-06-04T21:31",
+                                                                              "filename":  "Prot_000.pdf",
+                                                                              "size":  4201474
+                                                                          }
+                                                                      ]
+                                                    }
+                        },
+    "derivedSection":  {
+                           "miscInfoModule":  {
+                                                  "versionHolder":  "2026-08-24"
+                                              },
+                           "conditionBrowseModule":  {
+                                                         "meshes":  [
+                                                                        {
+                                                                            "id":  "D009765",
+                                                                            "term":  "Obesity"
+                                                                        },
+                                                                        {
+                                                                            "id":  "D050177",
+                                                                            "term":  "Overweight"
+                                                                        }
+                                                                    ],
+                                                         "ancestors":  [
+                                                                           {
+                                                                               "id":  "D044343",
+                                                                               "term":  "Overnutrition"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009748",
+                                                                               "term":  "Nutrition Disorders"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009750",
+                                                                               "term":  "Nutritional and Metabolic Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D001835",
+                                                                               "term":  "Body Weight"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D012816",
+                                                                               "term":  "Signs and Symptoms"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D013568",
+                                                                               "term":  "Pathological Conditions, Signs and Symptoms"
+                                                                           }
+                                                                       ]
+                                                     },
+                           "interventionBrowseModule":  {
+                                                            "meshes":  [
+                                                                           {
+                                                                               "id":  "D000098860",
+                                                                               "term":  "Tirzepatide"
+                                                                           },
+                                                                           {
+                                                                               "id":  "C000591245",
+                                                                               "term":  "semaglutide"
+                                                                           }
+                                                                       ],
+                                                            "ancestors":  [
+                                                                              {
+                                                                                  "id":  "D000067757",
+                                                                                  "term":  "Glucagon-Like Peptide-1 Receptor"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D000067756",
+                                                                                  "term":  "Glucagon-Like Peptide Receptors"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D043562",
+                                                                                  "term":  "Receptors, G-Protein-Coupled"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011956",
+                                                                                  "term":  "Receptors, Cell Surface"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D008565",
+                                                                                  "term":  "Membrane Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011506",
+                                                                                  "term":  "Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D000602",
+                                                                                  "term":  "Amino Acids, Peptides, and Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011964",
+                                                                                  "term":  "Receptors, Gastrointestinal Hormone"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D018000",
+                                                                                  "term":  "Receptors, Peptide"
+                                                                              }
+                                                                          ]
+                                                        }
+                       },
+    "hasResults":  false
+}

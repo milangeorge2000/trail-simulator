@@ -1,0 +1,1511 @@
+﻿{
+    "totalCount":  19045,
+    "studies":  [
+                    {
+                        "protocolSection":  {
+                                                "identificationModule":  {
+                                                                             "nctId":  "NCT00362765",
+                                                                             "orgStudyIdInfo":  {
+                                                                                                    "id":  "C LF23-0121 05 03"
+                                                                                                },
+                                                                             "secondaryIdInfos":  [
+                                                                                                      {
+                                                                                                          "id":  "2005-003347-31"
+                                                                                                      },
+                                                                                                      {
+                                                                                                          "id":  "2005",
+                                                                                                          "type":  "NIH",
+                                                                                                          "link":  "https://reporter.nih.gov/quickSearch/2005"
+                                                                                                      }
+                                                                                                  ],
+                                                                             "organization":  {
+                                                                                                  "fullName":  "Solvay Pharmaceuticals",
+                                                                                                  "class":  "INDUSTRY"
+                                                                                              },
+                                                                             "briefTitle":  "Fenofibrate and Metformin Insulin Sensitivity in Type 2 Diabetics Study",
+                                                                             "officialTitle":  "Assessment of Insulin Sensitivity in Type 2 Diabetics Treated With Metformin, Fenofibrate and Their Combination."
+                                                                         },
+                                                "statusModule":  {
+                                                                     "statusVerifiedDate":  "2008-08",
+                                                                     "overallStatus":  "TERMINATED",
+                                                                     "whyStopped":  "The study was prematurely terminated, due to difficulties in the recruitment of T2DM patients who are not under statin therapy at inclusion.",
+                                                                     "expandedAccessInfo":  {
+                                                                                                "hasExpandedAccess":  false
+                                                                                            },
+                                                                     "startDateStruct":  {
+                                                                                             "date":  "2006-10"
+                                                                                         },
+                                                                     "completionDateStruct":  {
+                                                                                                  "date":  "2007-07",
+                                                                                                  "type":  "ACTUAL"
+                                                                                              },
+                                                                     "studyFirstSubmitDate":  "2006-08-09",
+                                                                     "studyFirstSubmitQcDate":  "2006-08-09",
+                                                                     "studyFirstPostDateStruct":  {
+                                                                                                      "date":  "2006-08-10",
+                                                                                                      "type":  "ESTIMATED"
+                                                                                                  },
+                                                                     "lastUpdateSubmitDate":  "2008-08-12",
+                                                                     "lastUpdatePostDateStruct":  {
+                                                                                                      "date":  "2008-08-13",
+                                                                                                      "type":  "ESTIMATED"
+                                                                                                  }
+                                                                 },
+                                                "sponsorCollaboratorsModule":  {
+                                                                                   "responsibleParty":  {
+                                                                                                            "oldNameTitle":  "Philippe Jais",
+                                                                                                            "oldOrganization":  "Solvay Pharmaceuticals"
+                                                                                                        },
+                                                                                   "leadSponsor":  {
+                                                                                                       "name":  "Solvay Pharmaceuticals",
+                                                                                                       "class":  "INDUSTRY"
+                                                                                                   }
+                                                                               },
+                                                "oversightModule":  {
+                                                                        "oversightHasDmc":  false
+                                                                    },
+                                                "descriptionModule":  {
+                                                                          "briefSummary":  "Double-blind, randomized placebo-controlled study in type 2 diabetes and dyslipidemic patients.Patients will be randomized to one of four treatment arms for 16 weeks: placebo, fenofibrate, metformin, or metformin and fenofibrate combination."
+                                                                      },
+                                                "conditionsModule":  {
+                                                                         "conditions":  [
+                                                                                            "Type 2 Diabetes",
+                                                                                            "Dyslipidemia"
+                                                                                        ],
+                                                                         "keywords":  [
+                                                                                          "Type 2 Diabetes",
+                                                                                          "Dyslipidemia",
+                                                                                          "Hyperinsulinemic",
+                                                                                          "Clamp",
+                                                                                          "Metformin",
+                                                                                          "Fenofibrate"
+                                                                                      ]
+                                                                     },
+                                                "designModule":  {
+                                                                     "studyType":  "INTERVENTIONAL",
+                                                                     "phases":  [
+                                                                                    "PHASE2",
+                                                                                    "PHASE3"
+                                                                                ],
+                                                                     "designInfo":  {
+                                                                                        "allocation":  "RANDOMIZED",
+                                                                                        "interventionModel":  "PARALLEL",
+                                                                                        "primaryPurpose":  "TREATMENT",
+                                                                                        "maskingInfo":  {
+                                                                                                            "masking":  "QUADRUPLE",
+                                                                                                            "whoMasked":  [
+                                                                                                                              "PARTICIPANT",
+                                                                                                                              "CARE_PROVIDER",
+                                                                                                                              "INVESTIGATOR",
+                                                                                                                              "OUTCOMES_ASSESSOR"
+                                                                                                                          ]
+                                                                                                        }
+                                                                                    },
+                                                                     "enrollmentInfo":  {
+                                                                                            "count":  8,
+                                                                                            "type":  "ACTUAL"
+                                                                                        }
+                                                                 },
+                                                "armsInterventionsModule":  {
+                                                                                "armGroups":  [
+                                                                                                  {
+                                                                                                      "label":  "1",
+                                                                                                      "type":  "EXPERIMENTAL",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Drug: Fenofibrate",
+                                                                                                                                "Drug: Metformin"
+                                                                                                                            ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "2",
+                                                                                                      "type":  "ACTIVE_COMPARATOR",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Drug: Fenofibrate"
+                                                                                                                            ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "3",
+                                                                                                      "type":  "ACTIVE_COMPARATOR",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Drug: Metformin"
+                                                                                                                            ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "4",
+                                                                                                      "type":  "PLACEBO_COMPARATOR",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Drug: Placebo"
+                                                                                                                            ]
+                                                                                                  }
+                                                                                              ],
+                                                                                "interventions":  [
+                                                                                                      {
+                                                                                                          "type":  "DRUG",
+                                                                                                          "name":  "Fenofibrate",
+                                                                                                          "description":  "160 mg",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "1",
+                                                                                                                                 "2"
+                                                                                                                             ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                          "type":  "DRUG",
+                                                                                                          "name":  "Metformin",
+                                                                                                          "description":  "2000 mg",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "1",
+                                                                                                                                 "3"
+                                                                                                                             ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                          "type":  "DRUG",
+                                                                                                          "name":  "Placebo",
+                                                                                                          "description":  "Placebo",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "4"
+                                                                                                                             ]
+                                                                                                      }
+                                                                                                  ]
+                                                                            },
+                                                "outcomesModule":  {
+                                                                       "primaryOutcomes":  [
+                                                                                               {
+                                                                                                   "measure":  "Endogenous Glucose Production (EGP) and Glucose Disposal Rate (GDR) by two-step hyperinsulinemic euglycemic clamp (HEC)",
+                                                                                                   "timeFrame":  "16 weeks"
+                                                                                               }
+                                                                                           ],
+                                                                       "secondaryOutcomes":  [
+                                                                                                 {
+                                                                                                     "measure":  "Gluconeogenesis, Glycogenolysis, Skeletal muscle and liver fat content, Abdominal fat content, Body energy expenditure and respiratory quotient, Lipids and glycemic parameters",
+                                                                                                     "timeFrame":  "16 weeks"
+                                                                                                 }
+                                                                                             ]
+                                                                   },
+                                                "eligibilityModule":  {
+                                                                          "eligibilityCriteria":  "Inclusion Criteria:\n\n* Patients with type 2 diabetes mellitus and dyslipidemia.\n\nExclusion Criteria:\n\n* Type 1 diabetes.",
+                                                                          "healthyVolunteers":  false,
+                                                                          "sex":  "ALL",
+                                                                          "minimumAge":  "40 Years",
+                                                                          "maximumAge":  "75 Years",
+                                                                          "stdAges":  [
+                                                                                          "ADULT",
+                                                                                          "OLDER_ADULT"
+                                                                                      ]
+                                                                      },
+                                                "contactsLocationsModule":  {
+                                                                                "overallOfficials":  [
+                                                                                                         {
+                                                                                                             "name":  "Global Clinical Director Solvay",
+                                                                                                             "affiliation":  "Solvay Pharmaceuticals",
+                                                                                                             "role":  "STUDY_DIRECTOR"
+                                                                                                         }
+                                                                                                     ],
+                                                                                "locations":  [
+                                                                                                  {
+                                                                                                      "facility":  "Site 2",
+                                                                                                      "city":  "Turku",
+                                                                                                      "country":  "Finland",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  60.45148,
+                                                                                                                       "lon":  22.26869
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Site 3",
+                                                                                                      "city":  "Dublin",
+                                                                                                      "country":  "Ireland",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  53.33306,
+                                                                                                                       "lon":  -6.24889
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Site 1",
+                                                                                                      "city":  "Pisa",
+                                                                                                      "country":  "Italy",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  43.70853,
+                                                                                                                       "lon":  10.4036
+                                                                                                                   }
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                            },
+                        "derivedSection":  {
+                                               "miscInfoModule":  {
+                                                                      "versionHolder":  "2026-08-24"
+                                                                  },
+                                               "conditionBrowseModule":  {
+                                                                             "meshes":  [
+                                                                                            {
+                                                                                                "id":  "D003924",
+                                                                                                "term":  "Diabetes Mellitus, Type 2"
+                                                                                            },
+                                                                                            {
+                                                                                                "id":  "D050171",
+                                                                                                "term":  "Dyslipidemias"
+                                                                                            }
+                                                                                        ],
+                                                                             "ancestors":  [
+                                                                                               {
+                                                                                                   "id":  "D003920",
+                                                                                                   "term":  "Diabetes Mellitus"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D044882",
+                                                                                                   "term":  "Glucose Metabolism Disorders"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D008659",
+                                                                                                   "term":  "Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009750",
+                                                                                                   "term":  "Nutritional and Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D004700",
+                                                                                                   "term":  "Endocrine System Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D052439",
+                                                                                                   "term":  "Lipid Metabolism Disorders"
+                                                                                               }
+                                                                                           ]
+                                                                         },
+                                               "interventionBrowseModule":  {
+                                                                                "meshes":  [
+                                                                                               {
+                                                                                                   "id":  "D011345",
+                                                                                                   "term":  "Fenofibrate"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D008687",
+                                                                                                   "term":  "Metformin"
+                                                                                               }
+                                                                                           ],
+                                                                                "ancestors":  [
+                                                                                                  {
+                                                                                                      "id":  "D058607",
+                                                                                                      "term":  "Fibric Acids"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D058610",
+                                                                                                      "term":  "Isobutyrates"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D002087",
+                                                                                                      "term":  "Butyrates"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D000144",
+                                                                                                      "term":  "Acids, Acyclic"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D002264",
+                                                                                                      "term":  "Carboxylic Acids"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D009930",
+                                                                                                      "term":  "Organic Chemicals"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D010647",
+                                                                                                      "term":  "Phenyl Ethers"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D004987",
+                                                                                                      "term":  "Ethers"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D001577",
+                                                                                                      "term":  "Benzophenones"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D001555",
+                                                                                                      "term":  "Benzene Derivatives"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006841",
+                                                                                                      "term":  "Hydrocarbons, Aromatic"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006844",
+                                                                                                      "term":  "Hydrocarbons, Cyclic"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006838",
+                                                                                                      "term":  "Hydrocarbons"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D010636",
+                                                                                                      "term":  "Phenols"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D007659",
+                                                                                                      "term":  "Ketones"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D001645",
+                                                                                                      "term":  "Biguanides"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006146",
+                                                                                                      "term":  "Guanidines"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D000578",
+                                                                                                      "term":  "Amidines"
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                           },
+                        "hasResults":  false
+                    },
+                    {
+                        "protocolSection":  {
+                                                "identificationModule":  {
+                                                                             "nctId":  "NCT04613700",
+                                                                             "orgStudyIdInfo":  {
+                                                                                                    "id":  "The-ROSE"
+                                                                                                },
+                                                                             "organization":  {
+                                                                                                  "fullName":  "Steno Diabetes Center Copenhagen",
+                                                                                                  "class":  "OTHER"
+                                                                                              },
+                                                                             "briefTitle":  "The Role of Secretin on the Energy Homeostasis",
+                                                                             "officialTitle":  "The Role of Secretin on the Energy Homeostasis",
+                                                                             "acronym":  "THE-ROSE"
+                                                                         },
+                                                "statusModule":  {
+                                                                     "statusVerifiedDate":  "2020-11",
+                                                                     "overallStatus":  "COMPLETED",
+                                                                     "expandedAccessInfo":  {
+                                                                                                "hasExpandedAccess":  false
+                                                                                            },
+                                                                     "startDateStruct":  {
+                                                                                             "date":  "2020-03-01",
+                                                                                             "type":  "ACTUAL"
+                                                                                         },
+                                                                     "primaryCompletionDateStruct":  {
+                                                                                                         "date":  "2020-09-29",
+                                                                                                         "type":  "ACTUAL"
+                                                                                                     },
+                                                                     "completionDateStruct":  {
+                                                                                                  "date":  "2020-09-29",
+                                                                                                  "type":  "ACTUAL"
+                                                                                              },
+                                                                     "studyFirstSubmitDate":  "2020-10-19",
+                                                                     "studyFirstSubmitQcDate":  "2020-11-02",
+                                                                     "studyFirstPostDateStruct":  {
+                                                                                                      "date":  "2020-11-03",
+                                                                                                      "type":  "ACTUAL"
+                                                                                                  },
+                                                                     "lastUpdateSubmitDate":  "2020-11-03",
+                                                                     "lastUpdatePostDateStruct":  {
+                                                                                                      "date":  "2020-11-05",
+                                                                                                      "type":  "ACTUAL"
+                                                                                                  }
+                                                                 },
+                                                "sponsorCollaboratorsModule":  {
+                                                                                   "responsibleParty":  {
+                                                                                                            "type":  "SPONSOR"
+                                                                                                        },
+                                                                                   "leadSponsor":  {
+                                                                                                       "name":  "Steno Diabetes Center Copenhagen",
+                                                                                                       "class":  "OTHER"
+                                                                                                   }
+                                                                               },
+                                                "oversightModule":  {
+                                                                        "oversightHasDmc":  true,
+                                                                        "isFdaRegulatedDrug":  false,
+                                                                        "isFdaRegulatedDevice":  false
+                                                                    },
+                                                "descriptionModule":  {
+                                                                          "briefSummary":  "As of last year, new insight into the function of secretin was brought about as rodent studies showed secretin to possess potential body weight-regulating effects. In these studies, secretin was shown to increase non-shivering thermogenesis in brown adipose tissue (BAT), decrease meal size and promote meal discontinuation. The mechanisms behind these regulatory effect of secretin on energy homeostasis are unclear,",
+                                                                          "detailedDescription":  "Secretin was - as the first hormone - identified in 19021, but was not isolated until the 1960s. Secretin is produced in and secreted form small intestinal S cells. In the 1970s, the primary endocrine effects of secretin were unequivocally confirmed, namely potentiation of bicarbonate and pepsin secretion from the pancreas as well as stimulation of bile production in the liver. In the 1990s, the biosynthesis of secretin was delineated and its receptor was discovered. In the 2000s the pancreatic regulation of intestinal pH was shown to be secretin-mediated. As of last year, new insight into the function of secretin was brought about as rodent studies showed secretin to possess potential body weight-regulating effects. In these studies, secretin was shown to increase non-shivering thermogenesis in brown adipose tissue (BAT), decrease meal size and promote meal discontinuation.\n\nThe primary aim of this study is to evaluate the effect of a 5-hour intravenous infusion with the naturally occurring hormone secretin on ad libitum food intake (primary endpoint) compared to a double-blinded placebo (isotonic saline) infusion in 25 healthy young males."
+                                                                      },
+                                                "conditionsModule":  {
+                                                                         "conditions":  [
+                                                                                            "Obesity",
+                                                                                            "Metabolic Disease",
+                                                                                            "Diabetes",
+                                                                                            "Adiposity"
+                                                                                        ]
+                                                                     },
+                                                "designModule":  {
+                                                                     "studyType":  "INTERVENTIONAL",
+                                                                     "phases":  [
+                                                                                    "NA"
+                                                                                ],
+                                                                     "designInfo":  {
+                                                                                        "allocation":  "RANDOMIZED",
+                                                                                        "interventionModel":  "CROSSOVER",
+                                                                                        "interventionModelDescription":  "randomised, double-blinded, placebo-controlled, cross-over study",
+                                                                                        "primaryPurpose":  "BASIC_SCIENCE",
+                                                                                        "maskingInfo":  {
+                                                                                                            "masking":  "TRIPLE",
+                                                                                                            "whoMasked":  [
+                                                                                                                              "PARTICIPANT",
+                                                                                                                              "CARE_PROVIDER",
+                                                                                                                              "INVESTIGATOR"
+                                                                                                                          ]
+                                                                                                        }
+                                                                                    },
+                                                                     "enrollmentInfo":  {
+                                                                                            "count":  25,
+                                                                                            "type":  "ACTUAL"
+                                                                                        }
+                                                                 },
+                                                "armsInterventionsModule":  {
+                                                                                "armGroups":  [
+                                                                                                  {
+                                                                                                      "label":  "Secretin",
+                                                                                                      "type":  "ACTIVE_COMPARATOR",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Drug: Secretin"
+                                                                                                                            ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Placebo",
+                                                                                                      "type":  "PLACEBO_COMPARATOR",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Other: Placebo"
+                                                                                                                            ]
+                                                                                                  }
+                                                                                              ],
+                                                                                "interventions":  [
+                                                                                                      {
+                                                                                                          "type":  "DRUG",
+                                                                                                          "name":  "Secretin",
+                                                                                                          "description":  "Native hormone",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "Secretin"
+                                                                                                                             ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                          "type":  "OTHER",
+                                                                                                          "name":  "Placebo",
+                                                                                                          "description":  "Saline",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "Placebo"
+                                                                                                                             ]
+                                                                                                      }
+                                                                                                  ]
+                                                                            },
+                                                "outcomesModule":  {
+                                                                       "primaryOutcomes":  [
+                                                                                               {
+                                                                                                   "measure":  "Food intake on ad libitum meal",
+                                                                                                   "description":  "Kilojoule",
+                                                                                                   "timeFrame":  "300 minutes"
+                                                                                               },
+                                                                                               {
+                                                                                                   "measure":  "Duration of ad libitum meal",
+                                                                                                   "description":  "Duration in minutes",
+                                                                                                   "timeFrame":  "300 minutes"
+                                                                                               }
+                                                                                           ],
+                                                                       "secondaryOutcomes":  [
+                                                                                                 {
+                                                                                                     "measure":  "Water intake during ad libitum meal",
+                                                                                                     "description":  "mL",
+                                                                                                     "timeFrame":  "300 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "resting energy expenditure",
+                                                                                                     "description":  "Indirect calorimetry of respiration",
+                                                                                                     "timeFrame":  "Baseline, 90 minutes and 270 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Supraclavicular Brown adipose activity",
+                                                                                                     "description":  "Evaluated by neck skin temperature assessed using a non-invasive thermal imaging camera)",
+                                                                                                     "timeFrame":  "-15 to 15 , 90 and 270 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Appetite and satiety sensations (assessed by VASs),",
+                                                                                                     "description":  "Visual analogue scales with a scale of 1-10 (Direction of scale varies)",
+                                                                                                     "timeFrame":  "Every 15 minutes after infusion, until time-point 90, hereafter every 30 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Heart rate",
+                                                                                                     "description":  "heart rate .",
+                                                                                                     "timeFrame":  "every 15 minutes from from -15 to 300 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "systolic blood pressure",
+                                                                                                     "description":  "Systolic blood pressure",
+                                                                                                     "timeFrame":  "every 15 minutes from from -15 to 300 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Diastolic blood pressure",
+                                                                                                     "description":  "Diastolic blood pressures",
+                                                                                                     "timeFrame":  "every 15 minutes from from -15 to 300 minutes"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Gallbladder motility",
+                                                                                                     "description":  "Gallbladder motility measured by Ultrasound",
+                                                                                                     "timeFrame":  "Timepoint -30, 10,20,45,60,75,90,120,210,300 minutes"
+                                                                                                 }
+                                                                                             ]
+                                                                   },
+                                                "eligibilityModule":  {
+                                                                          "eligibilityCriteria":  "Inclusion Criteria:\n\n* Age between 18 and 75 years\n* Body mass index between 18.5 and 27.5 kg/m2\n* Informed consent\n* Body weight above 50 kg\n\nExclusion Criteria:\n\n* Anaemia (blood haemoglobin below normal range)\n* Known liver disease and/or alanine aminotransferase and/or aspartate transaminase \\\u003e 2 times upper normal values\n* Nephropathy (serum creatinine above normal range and/or albuminuria)\n* Clinically significant kidney function impairment or other laboratory findings leading to the diagnosis of clinically relevant disorders (thyroid dysfunction, anaemia etc)\n* Any physical or psychological condition that the investigators feel would interfere with trial participation",
+                                                                          "healthyVolunteers":  true,
+                                                                          "sex":  "MALE",
+                                                                          "minimumAge":  "18 Years",
+                                                                          "maximumAge":  "75 Years",
+                                                                          "stdAges":  [
+                                                                                          "ADULT",
+                                                                                          "OLDER_ADULT"
+                                                                                      ]
+                                                                      },
+                                                "contactsLocationsModule":  {
+                                                                                "overallOfficials":  [
+                                                                                                         {
+                                                                                                             "name":  "Filip K Knop, Professor, MD",
+                                                                                                             "affiliation":  "Gentofte Hospital",
+                                                                                                             "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                                         }
+                                                                                                     ],
+                                                                                "locations":  [
+                                                                                                  {
+                                                                                                      "facility":  "Herlev- Gentofte Hospital, Center for Clinical Metabolic Research",
+                                                                                                      "city":  "Hellerup",
+                                                                                                      "state":  "Copenhagen",
+                                                                                                      "zip":  "2900",
+                                                                                                      "country":  "Denmark",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  55.73204,
+                                                                                                                       "lon":  12.57093
+                                                                                                                   }
+                                                                                                  }
+                                                                                              ]
+                                                                            },
+                                                "referencesModule":  {
+                                                                         "references":  [
+                                                                                            {
+                                                                                                "pmid":  "39556772",
+                                                                                                "type":  "DERIVED",
+                                                                                                "citation":  "Heimburger SMN, Bentzen MJ, Kizilkaya HS, Hartmann B, Holst JJ, Rosenkilde MM, Dela F, Hansen SH, Rehfeld JF, Christensen MB, Knop FK. Secretin infusion decreases food intake in healthy men-a randomized, placebo-controlled, double-blind, crossover study. Eur J Endocrinol. 2024 Nov 27;191(6):545-557. doi: 10.1093/ejendo/lvae147."
+                                                                                            }
+                                                                                        ]
+                                                                     },
+                                                "ipdSharingStatementModule":  {
+                                                                                  "ipdSharing":  "NO"
+                                                                              }
+                                            },
+                        "derivedSection":  {
+                                               "miscInfoModule":  {
+                                                                      "versionHolder":  "2026-08-24"
+                                                                  },
+                                               "conditionBrowseModule":  {
+                                                                             "meshes":  [
+                                                                                            {
+                                                                                                "id":  "D009765",
+                                                                                                "term":  "Obesity"
+                                                                                            },
+                                                                                            {
+                                                                                                "id":  "D008659",
+                                                                                                "term":  "Metabolic Diseases"
+                                                                                            },
+                                                                                            {
+                                                                                                "id":  "D003920",
+                                                                                                "term":  "Diabetes Mellitus"
+                                                                                            }
+                                                                                        ],
+                                                                             "ancestors":  [
+                                                                                               {
+                                                                                                   "id":  "D050177",
+                                                                                                   "term":  "Overweight"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D044343",
+                                                                                                   "term":  "Overnutrition"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009748",
+                                                                                                   "term":  "Nutrition Disorders"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009750",
+                                                                                                   "term":  "Nutritional and Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D001835",
+                                                                                                   "term":  "Body Weight"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D012816",
+                                                                                                   "term":  "Signs and Symptoms"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D013568",
+                                                                                                   "term":  "Pathological Conditions, Signs and Symptoms"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D044882",
+                                                                                                   "term":  "Glucose Metabolism Disorders"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D004700",
+                                                                                                   "term":  "Endocrine System Diseases"
+                                                                                               }
+                                                                                           ]
+                                                                         },
+                                               "interventionBrowseModule":  {
+                                                                                "meshes":  [
+                                                                                               {
+                                                                                                   "id":  "D012633",
+                                                                                                   "term":  "Secretin"
+                                                                                               }
+                                                                                           ],
+                                                                                "ancestors":  [
+                                                                                                  {
+                                                                                                      "id":  "D005768",
+                                                                                                      "term":  "Gastrointestinal Hormones"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006728",
+                                                                                                      "term":  "Hormones"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006730",
+                                                                                                      "term":  "Hormones, Hormone Substitutes, and Hormone Antagonists"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D036361",
+                                                                                                      "term":  "Peptide Hormones"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D009479",
+                                                                                                      "term":  "Neuropeptides"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D010455",
+                                                                                                      "term":  "Peptides"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D000602",
+                                                                                                      "term":  "Amino Acids, Peptides, and Proteins"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D009419",
+                                                                                                      "term":  "Nerve Tissue Proteins"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D011506",
+                                                                                                      "term":  "Proteins"
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                           },
+                        "hasResults":  false
+                    },
+                    {
+                        "protocolSection":  {
+                                                "identificationModule":  {
+                                                                             "nctId":  "NCT06560307",
+                                                                             "orgStudyIdInfo":  {
+                                                                                                    "id":  "CLN 001-PR-01218"
+                                                                                                },
+                                                                             "organization":  {
+                                                                                                  "fullName":  "Enterra Medical, Inc.",
+                                                                                                  "class":  "INDUSTRY"
+                                                                                              },
+                                                                             "briefTitle":  "Study of Enhanced Programming Stimulation with the EnterraÂ® Therapy System",
+                                                                             "officialTitle":  "Examination of Programming with the EnterraÂ® Therapy System in a Double-Blinded, Randomized, Prospective Study in the Treatment of Nausea and Vomiting Symptoms Using Gastric Electrical Stimulation",
+                                                                             "acronym":  "EXPEDITE"
+                                                                         },
+                                                "statusModule":  {
+                                                                     "statusVerifiedDate":  "2024-11",
+                                                                     "overallStatus":  "RECRUITING",
+                                                                     "expandedAccessInfo":  {
+                                                                                                "hasExpandedAccess":  false
+                                                                                            },
+                                                                     "startDateStruct":  {
+                                                                                             "date":  "2024-07-25",
+                                                                                             "type":  "ACTUAL"
+                                                                                         },
+                                                                     "primaryCompletionDateStruct":  {
+                                                                                                         "date":  "2026-10",
+                                                                                                         "type":  "ESTIMATED"
+                                                                                                     },
+                                                                     "completionDateStruct":  {
+                                                                                                  "date":  "2026-12",
+                                                                                                  "type":  "ESTIMATED"
+                                                                                              },
+                                                                     "studyFirstSubmitDate":  "2024-08-15",
+                                                                     "studyFirstSubmitQcDate":  "2024-08-15",
+                                                                     "studyFirstPostDateStruct":  {
+                                                                                                      "date":  "2024-08-19",
+                                                                                                      "type":  "ACTUAL"
+                                                                                                  },
+                                                                     "lastUpdateSubmitDate":  "2024-11-13",
+                                                                     "lastUpdatePostDateStruct":  {
+                                                                                                      "date":  "2024-11-15",
+                                                                                                      "type":  "ACTUAL"
+                                                                                                  }
+                                                                 },
+                                                "sponsorCollaboratorsModule":  {
+                                                                                   "responsibleParty":  {
+                                                                                                            "type":  "SPONSOR"
+                                                                                                        },
+                                                                                   "leadSponsor":  {
+                                                                                                       "name":  "Enterra Medical, Inc.",
+                                                                                                       "class":  "INDUSTRY"
+                                                                                                   }
+                                                                               },
+                                                "oversightModule":  {
+                                                                        "oversightHasDmc":  false,
+                                                                        "isFdaRegulatedDrug":  false,
+                                                                        "isFdaRegulatedDevice":  true,
+                                                                        "isUsExport":  false
+                                                                    },
+                                                "descriptionModule":  {
+                                                                          "briefSummary":  "The purpose of this research study is to evaluate if an enhanced Enterra device programming strategy will improve symptoms associated with gastroparesis, improve symptoms in a faster amount of time, and improve quality of life measures.\n\nParticipants in this study will be evaluated for study entry criteria, have an Enterra Therapy System implanted, and be randomly assigned to one of two programming strategies. Participants will answer daily questions about their gastroparesis symptoms on an application with their phone/tablet. Participants will answer quality of life questionnaires about their gastroparesis symptoms at monthly study visits.\n\nParticipants will be involved in the study for up to six months after treatment assignment.\n\nProgramming parameters in the study are within currently approved labeling."
+                                                                      },
+                                                "conditionsModule":  {
+                                                                         "conditions":  [
+                                                                                            "Gastroparesis",
+                                                                                            "Gastroparesis Nondiabetic",
+                                                                                            "Gastroparesis Due to Diabetes Mellitus"
+                                                                                        ],
+                                                                         "keywords":  [
+                                                                                          "Gastric electrical stimulation",
+                                                                                          "Gastroparesis"
+                                                                                      ]
+                                                                     },
+                                                "designModule":  {
+                                                                     "studyType":  "INTERVENTIONAL",
+                                                                     "phases":  [
+                                                                                    "NA"
+                                                                                ],
+                                                                     "designInfo":  {
+                                                                                        "allocation":  "RANDOMIZED",
+                                                                                        "interventionModel":  "PARALLEL",
+                                                                                        "primaryPurpose":  "TREATMENT",
+                                                                                        "maskingInfo":  {
+                                                                                                            "masking":  "DOUBLE",
+                                                                                                            "whoMasked":  [
+                                                                                                                              "PARTICIPANT",
+                                                                                                                              "INVESTIGATOR"
+                                                                                                                          ]
+                                                                                                        }
+                                                                                    },
+                                                                     "enrollmentInfo":  {
+                                                                                            "count":  50,
+                                                                                            "type":  "ESTIMATED"
+                                                                                        }
+                                                                 },
+                                                "armsInterventionsModule":  {
+                                                                                "armGroups":  [
+                                                                                                  {
+                                                                                                      "label":  "Control Programming Stimulation",
+                                                                                                      "type":  "ACTIVE_COMPARATOR",
+                                                                                                      "description":  "Begin with nominal (lower stimulation) programming settings at Enterra Therapy System implantation. At treatment assignment, nominal programming will continue. Slight increases in device amplitude (stimulation) will be done at 3 Month visit and at later follow-up visits.",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Device: Enterra Therapy System"
+                                                                                                                            ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "label":  "Enhanced Programming Stimulation",
+                                                                                                      "type":  "EXPERIMENTAL",
+                                                                                                      "description":  "Begin with nominal (lower stimulation) programming settings at Enterra Therapy System implantation. At treatment assignment, moderate increases in device amplitude (stimulation) and duty cycle (on/off cycles) will be done. Further adjustments to amplitude, duty cycle, and/or frequency (rate of pulses) will be done at follow-up visits.",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Device: Enterra Therapy System"
+                                                                                                                            ]
+                                                                                                  }
+                                                                                              ],
+                                                                                "interventions":  [
+                                                                                                      {
+                                                                                                          "type":  "DEVICE",
+                                                                                                          "name":  "Enterra Therapy System",
+                                                                                                          "description":  "The EnterraÂ® Therapy System for gastric electrical stimulation (GES) is indicated for the treatment of chronic intractable (drug refractory) nausea and vomiting secondary to gastroparesis of diabetic or idiopathic etiology in patients aged 18 to 70 years.",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "Control Programming Stimulation",
+                                                                                                                                 "Enhanced Programming Stimulation"
+                                                                                                                             ],
+                                                                                                          "otherNames":  [
+                                                                                                                             "Gastric electrical stimulation"
+                                                                                                                         ]
+                                                                                                      }
+                                                                                                  ]
+                                                                            },
+                                                "outcomesModule":  {
+                                                                       "primaryOutcomes":  [
+                                                                                               {
+                                                                                                   "measure":  "Change in Vomiting Absolute Frequency",
+                                                                                                   "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) weekly vomiting absolute frequency",
+                                                                                                   "timeFrame":  "3 Months"
+                                                                                               },
+                                                                                               {
+                                                                                                   "measure":  "Change in Nausea Severity Score",
+                                                                                                   "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) nausea severity score",
+                                                                                                   "timeFrame":  "3 Months"
+                                                                                               }
+                                                                                           ],
+                                                                       "secondaryOutcomes":  [
+                                                                                                 {
+                                                                                                     "measure":  "Change in Vomiting Absolute Frequency",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) weekly vomiting absolute frequency",
+                                                                                                     "timeFrame":  "6 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Nausea Severity Score",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) nausea severity score",
+                                                                                                     "timeFrame":  "6 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Total Symptom Score",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) total symptom score",
+                                                                                                     "timeFrame":  "3 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Total Symptom Score",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) total symptom score",
+                                                                                                     "timeFrame":  "6 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Quality of Life Score",
+                                                                                                     "description":  "As measured by the Patient Assessment of Upper Gastrointestinal Disorders Quality of Life (PAGI-QoL) score",
+                                                                                                     "timeFrame":  "3 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Quality of Life Score",
+                                                                                                     "description":  "As measured by the Patient Assessment of Upper Gastrointestinal Disorders Quality of Life (PAGI-QoL) score",
+                                                                                                     "timeFrame":  "6 Months"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Vomiting Absolute Frequency",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) weekly vomiting absolute frequency",
+                                                                                                     "timeFrame":  "1 Month"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Nausea Severity Score",
+                                                                                                     "description":  "As measured by the American Neurogastroenterology and Motility Society Gastroparesis Cardinal Symptom Index-Daily Diary (ANMS GCSI-DD) nausea severity score",
+                                                                                                     "timeFrame":  "1 Month"
+                                                                                                 }
+                                                                                             ]
+                                                                   },
+                                                "eligibilityModule":  {
+                                                                          "eligibilityCriteria":  "Inclusion Criteria:\n\n1. Completed informed consent process with signed and dated informed consent form\n2. Stated willingness to comply with all study procedures and availability for the duration of the study\n3. Male or female, aged â¥18 or â¤70 years at time of EnterraÂ® therapy implantation\n4. Diagnosed with idiopathic or diabetic gastroparesis\n5. Delayed solid-phase gastric emptying study (Eggbeatersâ¢ test meal), completed within one year of patient enrollment in the study. Gastroparesis defined as \\\u003e 60% retained at 2 hours and/or \\\u003e10% retained at 4 hours\n6. Investigator confirms normal endoscopy within one year of enrollment in the study\n7. GCSI-DD score for nausea severity during the qualifying Baseline Period averaging 2.5 or more per week and vomiting averaging 5 or more episodes per week\n\nExclusion Criteria:\n\n1. Post-surgical gastroparesis (e.g., fundoplication, Billroth I or II) or other active stomach or gastrointestinal diseases disorders which could explain symptoms in the opinion of the investigator\n2. History of pyloroplasty or pyloromyotomy or G-POEM\n3. Pregnancy or breastfeeding at the time of consent, or intent to become pregnant during the study\n4. Active H. pylori infection\n5. Significant hepatic injury (elevated ALT, AST, bilirubin)\n6. Metabolic, mechanical, or mucosal inflammatory causes that may explain GI symptoms such as gallbladder disease, small bowel bacterial overgrowth, IBS, inflammatory bowel disease, celiac disease, liver or pancreatic disease, or bowel obstruction\n7. Patients with significant cardiac or cardiovascular disease, malignancy, or other conditions\n8. Participation in other clinical studies\n9. Use of narcotics more than three days per week or other drugs that may affect motility (e.g., Glucagon-like peptide 1 (GLP-1) agonist drug)\n10. Cannabis and/or cannabinoid use that exceeds either:\n\n    1. Greater than 3 days of usage per week with 2 or less occurrences each day of use, or\n    2. Greater than 3 grams of total usage per week\n11. Previous diagnosis or history of orthostatic intolerance, e.g., POTS, neurocardiogenic syncope, orthostatic hypotension\n12. Subject experiences discomfort during stimulation assessment that cannot be tolerated\n13. Subjects with an underlying disease leading to follow-up by MRI outside of current MR conditional indications\n14. Evidence of a failed response to temporary gastric electrical stimulation",
+                                                                          "healthyVolunteers":  false,
+                                                                          "sex":  "ALL",
+                                                                          "minimumAge":  "18 Years",
+                                                                          "maximumAge":  "70 Years",
+                                                                          "stdAges":  [
+                                                                                          "ADULT",
+                                                                                          "OLDER_ADULT"
+                                                                                      ]
+                                                                      },
+                                                "contactsLocationsModule":  {
+                                                                                "centralContacts":  [
+                                                                                                        {
+                                                                                                            "name":  "Timothy McAllister",
+                                                                                                            "role":  "CONTACT",
+                                                                                                            "phone":  "855-768-3772",
+                                                                                                            "email":  "clinicalresearch@enterramedical.com"
+                                                                                                        },
+                                                                                                        {
+                                                                                                            "name":  "Jason Hamann, PhD",
+                                                                                                            "role":  "CONTACT",
+                                                                                                            "phone":  "855-768-3772",
+                                                                                                            "email":  "clinicalresearch@enterramedical.com"
+                                                                                                        }
+                                                                                                    ],
+                                                                                "overallOfficials":  [
+                                                                                                         {
+                                                                                                             "name":  "Michael Awad, MD, PhD",
+                                                                                                             "affiliation":  "Washington University School of Medicine",
+                                                                                                             "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                                         }
+                                                                                                     ],
+                                                                                "locations":  [
+                                                                                                  {
+                                                                                                      "facility":  "University of South Florida",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "Tampa",
+                                                                                                      "state":  "Florida",
+                                                                                                      "zip":  "33620",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Beth Montera",
+                                                                                                                           "role":  "CONTACT",
+                                                                                                                           "phone":  "(813)844-7948",
+                                                                                                                           "email":  "bmontera@usf.edu"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Joseph Sujka, MD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  27.94752,
+                                                                                                                       "lon":  -82.45843
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "University of Louisville",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "Louisville",
+                                                                                                      "state":  "Kentucky",
+                                                                                                      "zip":  "40202",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Amy Perdue",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Abigail Stocker, MD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  38.25424,
+                                                                                                                       "lon":  -85.75941
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Henry Ford Health System",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "Detroit",
+                                                                                                      "state":  "Michigan",
+                                                                                                      "zip":  "48202",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Daniel Molitor",
+                                                                                                                           "role":  "CONTACT",
+                                                                                                                           "phone":  "(313)-916-8194",
+                                                                                                                           "email":  "dmolito2@hfhs.org"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Kellie McFarlin, MD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  42.33143,
+                                                                                                                       "lon":  -83.04575
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Washington University",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "St Louis",
+                                                                                                      "state":  "Missouri",
+                                                                                                      "zip":  "63110",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Asima Badic",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Michael Awad, MD, PhD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  38.62727,
+                                                                                                                       "lon":  -90.19789
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Foundation for Surgical Innovation",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "Portland",
+                                                                                                      "state":  "Oregon",
+                                                                                                      "zip":  "97213",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Angi Gill",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Christy Dunst, MD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  45.52345,
+                                                                                                                       "lon":  -122.67621
+                                                                                                                   }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "facility":  "Benaroya Research Institute at Virginia Mason",
+                                                                                                      "status":  "RECRUITING",
+                                                                                                      "city":  "Seattle",
+                                                                                                      "state":  "Washington",
+                                                                                                      "zip":  "98101",
+                                                                                                      "country":  "United States",
+                                                                                                      "contacts":  [
+                                                                                                                       {
+                                                                                                                           "name":  "Cheryl Shaw",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       },
+                                                                                                                       {
+                                                                                                                           "name":  "Pierre Blais, MD",
+                                                                                                                           "role":  "CONTACT"
+                                                                                                                       }
+                                                                                                                   ],
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  47.60621,
+                                                                                                                       "lon":  -122.33207
+                                                                                                                   }
+                                                                                                  }
+                                                                                              ]
+                                                                            },
+                                                "ipdSharingStatementModule":  {
+                                                                                  "ipdSharing":  "NO"
+                                                                              }
+                                            },
+                        "derivedSection":  {
+                                               "miscInfoModule":  {
+                                                                      "versionHolder":  "2026-08-24"
+                                                                  },
+                                               "conditionBrowseModule":  {
+                                                                             "meshes":  [
+                                                                                            {
+                                                                                                "id":  "D018589",
+                                                                                                "term":  "Gastroparesis"
+                                                                                            }
+                                                                                        ],
+                                                                             "ancestors":  [
+                                                                                               {
+                                                                                                   "id":  "D013272",
+                                                                                                   "term":  "Stomach Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D005767",
+                                                                                                   "term":  "Gastrointestinal Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D004066",
+                                                                                                   "term":  "Digestive System Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D010243",
+                                                                                                   "term":  "Paralysis"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009461",
+                                                                                                   "term":  "Neurologic Manifestations"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D012816",
+                                                                                                   "term":  "Signs and Symptoms"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D013568",
+                                                                                                   "term":  "Pathological Conditions, Signs and Symptoms"
+                                                                                               }
+                                                                                           ]
+                                                                         }
+                                           },
+                        "hasResults":  false
+                    },
+                    {
+                        "protocolSection":  {
+                                                "identificationModule":  {
+                                                                             "nctId":  "NCT01784471",
+                                                                             "orgStudyIdInfo":  {
+                                                                                                    "id":  "MF-1"
+                                                                                                },
+                                                                             "organization":  {
+                                                                                                  "fullName":  "Yaffa Golan, Ltd.",
+                                                                                                  "class":  "INDUSTRY"
+                                                                                              },
+                                                                             "briefTitle":  "Open-label Pilot Study to Assess the Use of Magic Footâ¢ in the Improvment of Parameters in Subject With Foot Symptoms",
+                                                                             "officialTitle":  "A Pilot Study to Assess the Use of the Magic Foot in the Improvement of Subjective and Objective Parameters in Subjects With Foot Symptoms as a Result of Diabetes or Peripheral Vascular Disease.",
+                                                                             "acronym":  "MF"
+                                                                         },
+                                                "statusModule":  {
+                                                                     "statusVerifiedDate":  "2017-02",
+                                                                     "overallStatus":  "COMPLETED",
+                                                                     "expandedAccessInfo":  {
+                                                                                                "hasExpandedAccess":  false
+                                                                                            },
+                                                                     "startDateStruct":  {
+                                                                                             "date":  "2012-11"
+                                                                                         },
+                                                                     "primaryCompletionDateStruct":  {
+                                                                                                         "date":  "2013-02",
+                                                                                                         "type":  "ACTUAL"
+                                                                                                     },
+                                                                     "completionDateStruct":  {
+                                                                                                  "date":  "2013-03-14",
+                                                                                                  "type":  "ACTUAL"
+                                                                                              },
+                                                                     "studyFirstSubmitDate":  "2013-01-30",
+                                                                     "studyFirstSubmitQcDate":  "2013-02-03",
+                                                                     "studyFirstPostDateStruct":  {
+                                                                                                      "date":  "2013-02-05",
+                                                                                                      "type":  "ESTIMATED"
+                                                                                                  },
+                                                                     "lastUpdateSubmitDate":  "2017-02-20",
+                                                                     "lastUpdatePostDateStruct":  {
+                                                                                                      "date":  "2017-02-23",
+                                                                                                      "type":  "ACTUAL"
+                                                                                                  }
+                                                                 },
+                                                "sponsorCollaboratorsModule":  {
+                                                                                   "responsibleParty":  {
+                                                                                                            "type":  "SPONSOR"
+                                                                                                        },
+                                                                                   "leadSponsor":  {
+                                                                                                       "name":  "Yaffa Golan, Ltd.",
+                                                                                                       "class":  "INDUSTRY"
+                                                                                                   }
+                                                                               },
+                                                "oversightModule":  {
+                                                                        "oversightHasDmc":  false
+                                                                    },
+                                                "descriptionModule":  {
+                                                                          "briefSummary":  "This is a single-arm, single-center, open-label, pilot study . 30 subjects with foot symptoms attributable to diabetes or peripheral vascular disease will be screened . Subjects meeting inclusion criteria will sign informed consent and enrolled. All 30 subjects will be treated with the Magic Footâ¢.\n\nIf there is any significant improvement in ICG or foot symptoms as obtained from self evaluation questionnaire, a further 30 subjects will be enrolled.",
+                                                                          "detailedDescription":  "This is a single-arm, single-center, open-label, pilot study . 30 subjects with foot symptoms attributable to diabetes or peripheral vascular disease will be screened and enrolled. Subjects meeting inclusion criteria will sign informed consent. They will undergo a full examination including blood pressure measurement, heart rate and ECG.\n\nA self evaluation questionnaire relating to foot and sleep disorder symptoms will be completed.\n\nA baseline screening ICG will be performed to measure total peripheral resistance CO (Cardiac Output) and SV (Stroke Volume).\n\nABI will be performed. The investigational product will be used for 30 minutes and ICG will be repeated.\n\nEach subject will be provided with a size appropriate pair of Magic Footâ¢ to use at home.\n\nMagic Footâ¢ will be used for thirty minutes daily for 30 days. This will be done at rest in the evening prior to bedtime. A diary to report compliance will be provided to the subjects. The subject will provide the completed diary to the site staff at day 14 and day 30. Subjects will be reassessed at Day 14. Self evaluation questionnaire will be completed. Subjects will continue with daily use of Magic Footâ¢. Subject will be reassessed at day 30. ICG, ABI (Ankle Bracial Index) and a final self assessment questionnaire will be repeated at day 30.\n\nAt the end of the study the Magic Footâ¢ will remain with the subjects. In consultation with the treating physician a decision will be made whether to continue with treatment or not."
+                                                                      },
+                                                "conditionsModule":  {
+                                                                         "conditions":  [
+                                                                                            "Diabetes",
+                                                                                            "Peripheral Vascular Disease"
+                                                                                        ],
+                                                                         "keywords":  [
+                                                                                          "Foot Symptoms",
+                                                                                          "Diabetes",
+                                                                                          "Peripheral Vascular Disease",
+                                                                                          "Magic Foot shoe"
+                                                                                      ]
+                                                                     },
+                                                "designModule":  {
+                                                                     "studyType":  "INTERVENTIONAL",
+                                                                     "phases":  [
+                                                                                    "NA"
+                                                                                ],
+                                                                     "designInfo":  {
+                                                                                        "allocation":  "NA",
+                                                                                        "interventionModel":  "SINGLE_GROUP",
+                                                                                        "primaryPurpose":  "SUPPORTIVE_CARE",
+                                                                                        "maskingInfo":  {
+                                                                                                            "masking":  "NONE"
+                                                                                                        }
+                                                                                    },
+                                                                     "enrollmentInfo":  {
+                                                                                            "count":  34,
+                                                                                            "type":  "ACTUAL"
+                                                                                        }
+                                                                 },
+                                                "armsInterventionsModule":  {
+                                                                                "armGroups":  [
+                                                                                                  {
+                                                                                                      "label":  "Magic foot shoe",
+                                                                                                      "type":  "EXPERIMENTAL",
+                                                                                                      "description":  "Magic Footâ¢ will be dispensed to all subjects. Shoes will be activated at the clinic for 30 minutes. Subjects will self-use and activate the shoes at home daily for 30 days.",
+                                                                                                      "interventionNames":  [
+                                                                                                                                "Device: Magic Footâ¢"
+                                                                                                                            ]
+                                                                                                  }
+                                                                                              ],
+                                                                                "interventions":  [
+                                                                                                      {
+                                                                                                          "type":  "DEVICE",
+                                                                                                          "name":  "Magic Footâ¢",
+                                                                                                          "description":  "Magic Footâ¢ is a shoe, providing massage together with acupressure or reflexology functions. The device is fully remotely operated and controlled.",
+                                                                                                          "armGroupLabels":  [
+                                                                                                                                 "Magic foot shoe"
+                                                                                                                             ]
+                                                                                                      }
+                                                                                                  ]
+                                                                            },
+                                                "outcomesModule":  {
+                                                                       "primaryOutcomes":  [
+                                                                                               {
+                                                                                                   "measure":  "Changes in total peripheral resistance as assessed by impedance cardiography (ICG) from baseline to day 30",
+                                                                                                   "timeFrame":  "From baseline to day 30."
+                                                                                               }
+                                                                                           ]
+                                                                   },
+                                                "eligibilityModule":  {
+                                                                          "eligibilityCriteria":  "Inclusion Criteria:\n\n1. Subject over the age of 18 with Type 1 / Type 2 diabetes or with PVD (Peripheral vascular disease) or ABI \\\u003c 0.9 with foot symptoms.\n2. Subject able and willing to comply with the requirements of the protocol.\n3. Subject able to understand and sign written informed consent to participate in the study.\n\nOne or more of the following foot symptoms:\n\n* Pain at rest\n* Pain on activity\n* Nocturnal feet pain\n* Burning sensations\n* Loss of sensation\n* Cold feet\n* Recurrent ulcers , wounds , injuries - longtime to heal\n\nExclusion Criteria:\n\n1. Active foot infection\n2. Open ulcer in shoe area\n3. Subjects with unstable or lifethreatening conditions\n4. History of malignancy\n5. Active Charcot arthropathy\n6. Impaired cognitive function -unable to sign informed consent\n7. History of drug or alcohol abuse\n8. Subject currently enrolled or has not yet completed other investigational device or drug study or subject is receiving other investigational agents.\n9. Other conditions based on Principle Investigators judgement",
+                                                                          "healthyVolunteers":  true,
+                                                                          "sex":  "ALL",
+                                                                          "minimumAge":  "18 Years",
+                                                                          "stdAges":  [
+                                                                                          "ADULT",
+                                                                                          "OLDER_ADULT"
+                                                                                      ]
+                                                                      },
+                                                "contactsLocationsModule":  {
+                                                                                "overallOfficials":  [
+                                                                                                         {
+                                                                                                             "name":  "Eliezer Klainman, M.D.",
+                                                                                                             "affiliation":  "Gefen Cardiac Health",
+                                                                                                             "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                                         }
+                                                                                                     ],
+                                                                                "locations":  [
+                                                                                                  {
+                                                                                                      "facility":  "Gefen Cardiac Health Center",
+                                                                                                      "city":  "Givâatayim",
+                                                                                                      "zip":  "53583",
+                                                                                                      "country":  "Israel",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  32.07225,
+                                                                                                                       "lon":  34.81253
+                                                                                                                   }
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                            },
+                        "derivedSection":  {
+                                               "miscInfoModule":  {
+                                                                      "versionHolder":  "2026-08-24"
+                                                                  },
+                                               "conditionBrowseModule":  {
+                                                                             "meshes":  [
+                                                                                            {
+                                                                                                "id":  "D003920",
+                                                                                                "term":  "Diabetes Mellitus"
+                                                                                            },
+                                                                                            {
+                                                                                                "id":  "D016491",
+                                                                                                "term":  "Peripheral Vascular Diseases"
+                                                                                            }
+                                                                                        ],
+                                                                             "ancestors":  [
+                                                                                               {
+                                                                                                   "id":  "D044882",
+                                                                                                   "term":  "Glucose Metabolism Disorders"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D008659",
+                                                                                                   "term":  "Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009750",
+                                                                                                   "term":  "Nutritional and Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D004700",
+                                                                                                   "term":  "Endocrine System Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D014652",
+                                                                                                   "term":  "Vascular Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D002318",
+                                                                                                   "term":  "Cardiovascular Diseases"
+                                                                                               }
+                                                                                           ]
+                                                                         }
+                                           },
+                        "hasResults":  false
+                    },
+                    {
+                        "protocolSection":  {
+                                                "identificationModule":  {
+                                                                             "nctId":  "NCT00368134",
+                                                                             "orgStudyIdInfo":  {
+                                                                                                    "id":  "CLAF237A1301"
+                                                                                                },
+                                                                             "organization":  {
+                                                                                                  "fullName":  "Novartis",
+                                                                                                  "class":  "INDUSTRY"
+                                                                                              },
+                                                                             "briefTitle":  "To Compare the Efficacy and Safey of Vildagliptin Compared to Voglibose in Patients With Type 2 Diabetes",
+                                                                             "officialTitle":  "A Multicenter, Randomized, Double-Blind, Active-Controlled Study to Compare the Effects of 12 Weeks Treatment With Vildagliptin 50 mg Bid to Voglibose 0.2 mg Tid in Patients With Type 2 Diabetes"
+                                                                         },
+                                                "statusModule":  {
+                                                                     "statusVerifiedDate":  "2007-06",
+                                                                     "overallStatus":  "COMPLETED",
+                                                                     "expandedAccessInfo":  {
+                                                                                                "hasExpandedAccess":  false
+                                                                                            },
+                                                                     "startDateStruct":  {
+                                                                                             "date":  "2006-08"
+                                                                                         },
+                                                                     "studyFirstSubmitDate":  "2006-08-23",
+                                                                     "studyFirstSubmitQcDate":  "2006-08-23",
+                                                                     "studyFirstPostDateStruct":  {
+                                                                                                      "date":  "2006-08-24",
+                                                                                                      "type":  "ESTIMATED"
+                                                                                                  },
+                                                                     "lastUpdateSubmitDate":  "2007-06-27",
+                                                                     "lastUpdatePostDateStruct":  {
+                                                                                                      "date":  "2007-06-28",
+                                                                                                      "type":  "ESTIMATED"
+                                                                                                  }
+                                                                 },
+                                                "sponsorCollaboratorsModule":  {
+                                                                                   "leadSponsor":  {
+                                                                                                       "name":  "Novartis",
+                                                                                                       "class":  "INDUSTRY"
+                                                                                                   }
+                                                                               },
+                                                "descriptionModule":  {
+                                                                          "briefSummary":  "This study is designed to evaluate the efficacy, safety and tolerability of vildagliptin compared to voglibose in patients with type 2 diabetes. Please note this study is not being conducted in the United States."
+                                                                      },
+                                                "conditionsModule":  {
+                                                                         "conditions":  [
+                                                                                            "Diabetes Mellitus, Type 2"
+                                                                                        ],
+                                                                         "keywords":  [
+                                                                                          "Type 2 Diabetes",
+                                                                                          "Vildagliptin",
+                                                                                          "HbA1c"
+                                                                                      ]
+                                                                     },
+                                                "designModule":  {
+                                                                     "studyType":  "INTERVENTIONAL",
+                                                                     "phases":  [
+                                                                                    "PHASE3"
+                                                                                ],
+                                                                     "designInfo":  {
+                                                                                        "allocation":  "RANDOMIZED",
+                                                                                        "interventionModel":  "PARALLEL",
+                                                                                        "primaryPurpose":  "TREATMENT",
+                                                                                        "maskingInfo":  {
+                                                                                                            "masking":  "DOUBLE"
+                                                                                                        }
+                                                                                    },
+                                                                     "enrollmentInfo":  {
+                                                                                            "count":  370
+                                                                                        }
+                                                                 },
+                                                "armsInterventionsModule":  {
+                                                                                "interventions":  [
+                                                                                                      {
+                                                                                                          "type":  "DRUG",
+                                                                                                          "name":  "Vildagliptin"
+                                                                                                      }
+                                                                                                  ]
+                                                                            },
+                                                "outcomesModule":  {
+                                                                       "primaryOutcomes":  [
+                                                                                               {
+                                                                                                   "measure":  "Change in HbA1c after 12 weeks"
+                                                                                               }
+                                                                                           ],
+                                                                       "secondaryOutcomes":  [
+                                                                                                 {
+                                                                                                     "measure":  "Change in FPG after 12 weeks"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in Fasting Lipids after 12 weeks"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in HOMA-IR after 12 weeks"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Change in HOMA-B after 12 weeks"
+                                                                                                 },
+                                                                                                 {
+                                                                                                     "measure":  "Safety Profile after 12 weeks treatment"
+                                                                                                 }
+                                                                                             ]
+                                                                   },
+                                                "eligibilityModule":  {
+                                                                          "eligibilityCriteria":  "Inclusion Criteria:\n\n* Diagnosis as Type 2 Diabetes\n* Patients who have been placed on dietary therapy/exercise therapy, without achievement of glycemic control\n* Outpatients\n\nExclusion Criteria:\n\n* Type 1 diabetes mellitus, diabetes that is a result of pancreatic injury, or secondary forms of diabetes\n* Significant heart diseases\n* Significant diabetic complications\n\nOther protocol-defined inclusion/exclusion criteria may apply",
+                                                                          "sex":  "ALL",
+                                                                          "minimumAge":  "20 Years",
+                                                                          "stdAges":  [
+                                                                                          "ADULT",
+                                                                                          "OLDER_ADULT"
+                                                                                      ]
+                                                                      },
+                                                "contactsLocationsModule":  {
+                                                                                "overallOfficials":  [
+                                                                                                         {
+                                                                                                             "name":  "Novartis Pharmaceuticals",
+                                                                                                             "affiliation":  "Novartis Pharmaceuticals",
+                                                                                                             "role":  "STUDY_DIRECTOR"
+                                                                                                         }
+                                                                                                     ],
+                                                                                "locations":  [
+                                                                                                  {
+                                                                                                      "facility":  "Novartis Pharmaceuticals",
+                                                                                                      "city":  "Tokyo",
+                                                                                                      "country":  "Japan",
+                                                                                                      "geoPoint":  {
+                                                                                                                       "lat":  35.6895,
+                                                                                                                       "lon":  139.69171
+                                                                                                                   }
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                            },
+                        "derivedSection":  {
+                                               "miscInfoModule":  {
+                                                                      "versionHolder":  "2026-08-24"
+                                                                  },
+                                               "conditionBrowseModule":  {
+                                                                             "meshes":  [
+                                                                                            {
+                                                                                                "id":  "D003924",
+                                                                                                "term":  "Diabetes Mellitus, Type 2"
+                                                                                            }
+                                                                                        ],
+                                                                             "ancestors":  [
+                                                                                               {
+                                                                                                   "id":  "D003920",
+                                                                                                   "term":  "Diabetes Mellitus"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D044882",
+                                                                                                   "term":  "Glucose Metabolism Disorders"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D008659",
+                                                                                                   "term":  "Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D009750",
+                                                                                                   "term":  "Nutritional and Metabolic Diseases"
+                                                                                               },
+                                                                                               {
+                                                                                                   "id":  "D004700",
+                                                                                                   "term":  "Endocrine System Diseases"
+                                                                                               }
+                                                                                           ]
+                                                                         },
+                                               "interventionBrowseModule":  {
+                                                                                "meshes":  [
+                                                                                               {
+                                                                                                   "id":  "D000077597",
+                                                                                                   "term":  "Vildagliptin"
+                                                                                               }
+                                                                                           ],
+                                                                                "ancestors":  [
+                                                                                                  {
+                                                                                                      "id":  "D009570",
+                                                                                                      "term":  "Nitriles"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D009930",
+                                                                                                      "term":  "Organic Chemicals"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D011759",
+                                                                                                      "term":  "Pyrrolidines"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006573",
+                                                                                                      "term":  "Heterocyclic Compounds, 1-Ring"
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "id":  "D006571",
+                                                                                                      "term":  "Heterocyclic Compounds"
+                                                                                                  }
+                                                                                              ]
+                                                                            }
+                                           },
+                        "hasResults":  false
+                    }
+                ],
+    "nextPageToken":  "ZVt07cGHkvI2wRk2CJf6_LLtj9CXIscwd7KrgP4TmDie"
+}
