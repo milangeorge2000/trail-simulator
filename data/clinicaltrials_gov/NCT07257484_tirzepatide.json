@@ -1,0 +1,388 @@
+﻿{
+    "protocolSection":  {
+                            "identificationModule":  {
+                                                         "nctId":  "NCT07257484",
+                                                         "orgStudyIdInfo":  {
+                                                                                "id":  "25-06029016"
+                                                                            },
+                                                         "secondaryIdInfos":  [
+                                                                                  {
+                                                                                      "id":  "KL2TR002385",
+                                                                                      "type":  "NIH",
+                                                                                      "link":  "https://reporter.nih.gov/quickSearch/KL2TR002385"
+                                                                                  }
+                                                                              ],
+                                                         "organization":  {
+                                                                              "fullName":  "Weill Medical College of Cornell University",
+                                                                              "class":  "OTHER"
+                                                                          },
+                                                         "briefTitle":  "Tirzepatide\u0027s Role in Postmenopausal HR+ Breast Cancer Survivors",
+                                                         "officialTitle":  "Tirzepatide\u0027s Role in Postmenopausal HR+ Breast Cancer Survivors"
+                                                     },
+                            "statusModule":  {
+                                                 "statusVerifiedDate":  "2026-07",
+                                                 "overallStatus":  "RECRUITING",
+                                                 "expandedAccessInfo":  {
+                                                                            "hasExpandedAccess":  false
+                                                                        },
+                                                 "startDateStruct":  {
+                                                                         "date":  "2026-06-08",
+                                                                         "type":  "ACTUAL"
+                                                                     },
+                                                 "primaryCompletionDateStruct":  {
+                                                                                     "date":  "2027-12-03",
+                                                                                     "type":  "ESTIMATED"
+                                                                                 },
+                                                 "completionDateStruct":  {
+                                                                              "date":  "2028-02-25",
+                                                                              "type":  "ESTIMATED"
+                                                                          },
+                                                 "studyFirstSubmitDate":  "2025-11-20",
+                                                 "studyFirstSubmitQcDate":  "2025-11-20",
+                                                 "studyFirstPostDateStruct":  {
+                                                                                  "date":  "2025-12-02",
+                                                                                  "type":  "ACTUAL"
+                                                                              },
+                                                 "lastUpdateSubmitDate":  "2026-07-21",
+                                                 "lastUpdatePostDateStruct":  {
+                                                                                  "date":  "2026-07-22",
+                                                                                  "type":  "ACTUAL"
+                                                                              }
+                                             },
+                            "sponsorCollaboratorsModule":  {
+                                                               "responsibleParty":  {
+                                                                                        "type":  "SPONSOR"
+                                                                                    },
+                                                               "leadSponsor":  {
+                                                                                   "name":  "Weill Medical College of Cornell University",
+                                                                                   "class":  "OTHER"
+                                                                               },
+                                                               "collaborators":  [
+                                                                                     {
+                                                                                         "name":  "National Center for Advancing Translational Sciences (NCATS)",
+                                                                                         "class":  "NIH"
+                                                                                     }
+                                                                                 ]
+                                                           },
+                            "oversightModule":  {
+                                                    "oversightHasDmc":  true,
+                                                    "isFdaRegulatedDrug":  true,
+                                                    "isFdaRegulatedDevice":  false,
+                                                    "isUsExport":  false
+                                                },
+                            "descriptionModule":  {
+                                                      "briefSummary":  "This study will explore whether tirzepatide is a practical and acceptable treatment for postmenopausal females with a history of hormone receptor-positive breast cancer and obesity. The investigators aim to understand whether participants are willing and able to take this medication once weekly for 6 months and whether it may help improve weight and overall health. There will be monthly check-ins to monitor progress and safety. At the beginning and end of the study, participants will undergo body composition assessments, blood tests and a stool sample will be collected, and surveys will be completed."
+                                                  },
+                            "conditionsModule":  {
+                                                     "conditions":  [
+                                                                        "Obesity (Disorder)",
+                                                                        "Breast Cancer"
+                                                                    ],
+                                                     "keywords":  [
+                                                                      "tirzepatide",
+                                                                      "hormone receptor positive",
+                                                                      "HR+",
+                                                                      "postmenopausal"
+                                                                  ]
+                                                 },
+                            "designModule":  {
+                                                 "studyType":  "INTERVENTIONAL",
+                                                 "phases":  [
+                                                                "PHASE4"
+                                                            ],
+                                                 "designInfo":  {
+                                                                    "allocation":  "NA",
+                                                                    "interventionModel":  "SINGLE_GROUP",
+                                                                    "primaryPurpose":  "TREATMENT",
+                                                                    "maskingInfo":  {
+                                                                                        "masking":  "NONE"
+                                                                                    }
+                                                                },
+                                                 "enrollmentInfo":  {
+                                                                        "count":  30,
+                                                                        "type":  "ESTIMATED"
+                                                                    }
+                                             },
+                            "armsInterventionsModule":  {
+                                                            "armGroups":  [
+                                                                              {
+                                                                                  "label":  "Drug",
+                                                                                  "type":  "EXPERIMENTAL",
+                                                                                  "interventionNames":  [
+                                                                                                            "Drug: Tirzepatide"
+                                                                                                        ]
+                                                                              }
+                                                                          ],
+                                                            "interventions":  [
+                                                                                  {
+                                                                                      "type":  "DRUG",
+                                                                                      "name":  "Tirzepatide",
+                                                                                      "description":  "Participants will take tirzepatide weekly for 24 weeks. The dose will be adjusted on a monthly basis as clinically indicated.",
+                                                                                      "armGroupLabels":  [
+                                                                                                             "Drug"
+                                                                                                         ]
+                                                                                  }
+                                                                              ]
+                                                        },
+                            "outcomesModule":  {
+                                                   "primaryOutcomes":  [
+                                                                           {
+                                                                               "measure":  "Percentage of participants completing week 24 visit with all required assessments",
+                                                                               "timeFrame":  "24 weeks"
+                                                                           }
+                                                                       ],
+                                                   "secondaryOutcomes":  [
+                                                                             {
+                                                                                 "measure":  "Percent change in body weight from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in visceral fat mass from baseline to week 24",
+                                                                                 "description":  "As assessed by SECA scan",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in visceral fat mass from baseline to week 24",
+                                                                                 "description":  "As assessed by SECA scan",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in fasting glucose from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in fasting glucose from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in fasting insulin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in fasting insulin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in hemoglobin A1c from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in hemoglobin A1c from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in IGF-1 from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in IGF-1 from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in leptin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in leptin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in adiponectin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in adiponectin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in hs-CRP from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in hs-CRP from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Absolute change in ghrelin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "Percent change in ghrelin from baseline to week 24",
+                                                                                 "timeFrame":  "Baseline, 24 weeks"
+                                                                             }
+                                                                         ]
+                                               },
+                            "eligibilityModule":  {
+                                                      "eligibilityCriteria":  "Inclusion Criteria:\n\n* Biologically female\n* Age â¥ 18\n* Obesity as defined by current BMI â¥ 30 kg/mÂ² or â¥ 27.5 kg/mÂ² for individuals of Asian ancestry\n* Postmenopausal as defined by one or more of the following\n\n  * Age â¥60 years\n  * Age \\\u003c60 years with amenorrhea for â¥ 1 year\n  * Documented bilateral surgical oophorectomy\n  * Chemical menopause with the addition of LHRH agonists at least 12 weeks prior to enrolment, and plan to remain on LHRH agonists throughout the trial\n* HR+ (ER and/or PR) stage 0-III breast cancer\n* Completed curative treatment (surgery, chemotherapy, radiotherapy) at least 12 weeks prior to enrolment\n* Insurance approval for tirzepatide or willing to pay out of pocket\n* Willing to provide informed consent and comply with study procedures\n\nExclusion Criteria:\n\n* Stage IV breast cancer\n* Concomitant use of CDK inhibitors\n* Concomitant use of antiHER2 therapy\n* The PI may be consulted regarding enrollment of females receiving other endocrine therapy medications\n* Other active malignancy requiring treatment\n* Enrollment in another investigational clinical trial\n* Contraindication to tirzepatide\n* Treatment with a GLP-1 receptor agonist within the last 3 months\n* Diabetes requiring insulin\n* Any disorder, unwillingness, or inability, not covered by any of the other exclusion criteria, which in the investigator\u0027s opinion, might jeopardize the subject\u0027s safety or compliance with the protocol",
+                                                      "healthyVolunteers":  false,
+                                                      "sex":  "FEMALE",
+                                                      "minimumAge":  "18 Years",
+                                                      "stdAges":  [
+                                                                      "ADULT",
+                                                                      "OLDER_ADULT"
+                                                                  ]
+                                                  },
+                            "contactsLocationsModule":  {
+                                                            "centralContacts":  [
+                                                                                    {
+                                                                                        "name":  "Lynelle Weis",
+                                                                                        "role":  "CONTACT",
+                                                                                        "phone":  "646-962-2423",
+                                                                                        "email":  "ljw4002@med.cornell.edu"
+                                                                                    },
+                                                                                    {
+                                                                                        "name":  "Henry Cheng",
+                                                                                        "role":  "CONTACT",
+                                                                                        "phone":  "646-962-6026",
+                                                                                        "email":  "hec4011@med.cornell.edu"
+                                                                                    }
+                                                                                ],
+                                                            "overallOfficials":  [
+                                                                                     {
+                                                                                         "name":  "Sarah Schmitz, MD",
+                                                                                         "affiliation":  "Weill Medical College of Cornell University",
+                                                                                         "role":  "PRINCIPAL_INVESTIGATOR"
+                                                                                     }
+                                                                                 ],
+                                                            "locations":  [
+                                                                              {
+                                                                                  "facility":  "Weill Cornell Medicine",
+                                                                                  "status":  "RECRUITING",
+                                                                                  "city":  "New York",
+                                                                                  "state":  "New York",
+                                                                                  "zip":  "10021",
+                                                                                  "country":  "United States",
+                                                                                  "contacts":  [
+                                                                                                   {
+                                                                                                       "name":  "Sarah Schmitz, MD",
+                                                                                                       "role":  "CONTACT",
+                                                                                                       "phone":  "646-962-2111",
+                                                                                                       "email":  "hls9007@med.cornell.edu"
+                                                                                                   }
+                                                                                               ],
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.71427,
+                                                                                                   "lon":  -74.00597
+                                                                                               }
+                                                                              }
+                                                                          ]
+                                                        },
+                            "ipdSharingStatementModule":  {
+                                                              "ipdSharing":  "NO"
+                                                          }
+                        },
+    "derivedSection":  {
+                           "miscInfoModule":  {
+                                                  "versionHolder":  "2026-08-24"
+                                              },
+                           "conditionBrowseModule":  {
+                                                         "meshes":  [
+                                                                        {
+                                                                            "id":  "D009765",
+                                                                            "term":  "Obesity"
+                                                                        },
+                                                                        {
+                                                                            "id":  "D001943",
+                                                                            "term":  "Breast Neoplasms"
+                                                                        }
+                                                                    ],
+                                                         "ancestors":  [
+                                                                           {
+                                                                               "id":  "D050177",
+                                                                               "term":  "Overweight"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D044343",
+                                                                               "term":  "Overnutrition"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009748",
+                                                                               "term":  "Nutrition Disorders"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009750",
+                                                                               "term":  "Nutritional and Metabolic Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D001835",
+                                                                               "term":  "Body Weight"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D012816",
+                                                                               "term":  "Signs and Symptoms"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D013568",
+                                                                               "term":  "Pathological Conditions, Signs and Symptoms"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009371",
+                                                                               "term":  "Neoplasms by Site"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009369",
+                                                                               "term":  "Neoplasms"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D001941",
+                                                                               "term":  "Breast Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D012871",
+                                                                               "term":  "Skin Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D017437",
+                                                                               "term":  "Skin and Connective Tissue Diseases"
+                                                                           }
+                                                                       ]
+                                                     },
+                           "interventionBrowseModule":  {
+                                                            "meshes":  [
+                                                                           {
+                                                                               "id":  "D000098860",
+                                                                               "term":  "Tirzepatide"
+                                                                           }
+                                                                       ],
+                                                            "ancestors":  [
+                                                                              {
+                                                                                  "id":  "D000067757",
+                                                                                  "term":  "Glucagon-Like Peptide-1 Receptor"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D000067756",
+                                                                                  "term":  "Glucagon-Like Peptide Receptors"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D043562",
+                                                                                  "term":  "Receptors, G-Protein-Coupled"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011956",
+                                                                                  "term":  "Receptors, Cell Surface"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D008565",
+                                                                                  "term":  "Membrane Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011506",
+                                                                                  "term":  "Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D000602",
+                                                                                  "term":  "Amino Acids, Peptides, and Proteins"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D011964",
+                                                                                  "term":  "Receptors, Gastrointestinal Hormone"
+                                                                              },
+                                                                              {
+                                                                                  "id":  "D018000",
+                                                                                  "term":  "Receptors, Peptide"
+                                                                              }
+                                                                          ]
+                                                        }
+                       },
+    "hasResults":  false
+}

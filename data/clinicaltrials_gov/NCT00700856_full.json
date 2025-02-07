@@ -1,0 +1,853 @@
+﻿{
+    "protocolSection":  {
+                            "identificationModule":  {
+                                                         "nctId":  "NCT00700856",
+                                                         "orgStudyIdInfo":  {
+                                                                                "id":  "FARM6T9CET"
+                                                                            },
+                                                         "organization":  {
+                                                                              "fullName":  "Italian Society of Diabetology",
+                                                                              "class":  "OTHER"
+                                                                          },
+                                                         "briefTitle":  "Thiazolidinediones Or Sulphonylureas and Cardiovascular Accidents.Intervention Trial",
+                                                         "officialTitle":  "Effects on Incidence of Cardiovascular Events of the Addition of Pioglitazone as Compared With a Sulphonylurea in Type 2 Diabetic Patients Inadequately Controlled With Metformin.",
+                                                         "acronym":  "TOSCA IT"
+                                                     },
+                            "statusModule":  {
+                                                 "statusVerifiedDate":  "2015-08",
+                                                 "overallStatus":  "UNKNOWN",
+                                                 "lastKnownStatus":  "ACTIVE_NOT_RECRUITING",
+                                                 "expandedAccessInfo":  {
+                                                                            "hasExpandedAccess":  false
+                                                                        },
+                                                 "startDateStruct":  {
+                                                                         "date":  "2008-09"
+                                                                     },
+                                                 "primaryCompletionDateStruct":  {
+                                                                                     "date":  "2018-12",
+                                                                                     "type":  "ESTIMATED"
+                                                                                 },
+                                                 "completionDateStruct":  {
+                                                                              "date":  "2018-12",
+                                                                              "type":  "ESTIMATED"
+                                                                          },
+                                                 "studyFirstSubmitDate":  "2008-06-18",
+                                                 "studyFirstSubmitQcDate":  "2008-06-18",
+                                                 "studyFirstPostDateStruct":  {
+                                                                                  "date":  "2008-06-19",
+                                                                                  "type":  "ESTIMATED"
+                                                                              },
+                                                 "lastUpdateSubmitDate":  "2015-08-26",
+                                                 "lastUpdatePostDateStruct":  {
+                                                                                  "date":  "2015-08-27",
+                                                                                  "type":  "ESTIMATED"
+                                                                              }
+                                             },
+                            "sponsorCollaboratorsModule":  {
+                                                               "responsibleParty":  {
+                                                                                        "type":  "SPONSOR"
+                                                                                    },
+                                                               "leadSponsor":  {
+                                                                                   "name":  "Italian Society of Diabetology",
+                                                                                   "class":  "OTHER"
+                                                                               },
+                                                               "collaborators":  [
+                                                                                     {
+                                                                                         "name":  "Associazione Medici Diabetologi (AMD)",
+                                                                                         "class":  "UNKNOWN"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Associazione Nazionale Medici Cardiologi Ospedalieri",
+                                                                                         "class":  "OTHER"
+                                                                                     }
+                                                                                 ]
+                                                           },
+                            "oversightModule":  {
+                                                    "oversightHasDmc":  true
+                                                },
+                            "descriptionModule":  {
+                                                      "briefSummary":  "Background: In patients with type 2 diabetes inadequately controlled with metformin, two main therapeutic options are equally plausible: add-on a sulfonylurea (SU) or a thiazolidinedione (TZD). Since the two classes of drugs clearly differ in terms of mechanisms of action, side effects, economic costs and cardiovascular risk factors profile, a direct comparison of the two therapeutic strategies would be most appropriate.\n\nAims: 1) To evaluate the effects of add-on pioglitazone as compared with add-on a SU on the incidence of cardiovascular events in type 2 diabetic patients inadequately controlled with metformin; 2) To compare the two treatments in terms of glycemic control, safety, and economic costs.\n\nMethods: multicentre, randomised, open label, parallel group trial of 48 months duration. Eligible participants (type 2 diabetic males and females, aged 50-75 years, BMI 20-45 Kg/m2, in treatment for the last two months with metformin 2 gr/die in monotherapy and with HbA1c \\\u003e =7.0% and \\\u003c= 9.0%) will be randomized to add-on: a SU - glibenclamide (5-15 mg/die), gliclazide (30-120 mg/die), glimepiride (2-6 mg/die), chosen according to local practice - or pioglitazone (15-45 mg/die). A HbA1c value \\\u003e 8.0 % on two consecutive occasions will lead to addition of insulin to ongoing oral therapy.\n\nPrimary efficacy outcome: a composite endpoint of all-cause mortality, non fatal MI (including silent MI), non fatal stroke, and unplanned coronary revascularization.\n\nSecondary outcomes. Principal secondary outcome: a composite ischemic endpoint of sudden death, fatal and non fatal acute MI (including silent MI), fatal and non fatal stroke, major amputations (above ankle), endovascular or surgical intervention on the coronary, leg or carotid arteries.\n\nOther secondary outcomes\n\n\\- a composite cardiovascular end point including the primary end point plus hospitalization for heart failure, endovascular or surgical intervention on the coronary, leg or carotid arteries, silent MI, angina - by WHO criteria and confirmed by a new electrocardiogram abnormality - intermittent claudication with an ankle/brachial index lower than 090; events of heart failure; a microvascular endpoint including: plasma creatinine increase of 2 times above the baseline value or creatinine clearance reduction of 20ml/min/1. 73m2 or development of overt nephropathy (dialysis or plasma creatinine \\\u003e3,3 mg/dl) or macroalbuminuria; glycemic control (changes from baseline in HBA1c, time to failure of glycemic control, i.e., HBA1c \\\u003e8.0% on two consecutive occasions three months apart); major CV risk factors (lipids, blood pressure, microalbuminuria, inflammation markers, waist circumference); safety and side effects; direct and indirect costs.\n\nData regarding CV endpoints, safety, tolerability, and study conduct will be monitored and analyzed by an independent committee, and will be not available to the study investigators until the closing of data collection. Efficacy end points will be analyzed on an intention-to-treat basis.",
+                                                      "detailedDescription":  "Cardiovascular (CV) disease is the most common cause of morbidity and mortality among diabetic patients.The UK Prospective Diabetes Study (UKPDS)clearly showed that tight glycemic control significantly decreases diabetes-related events. Therefore, achievement of HbA1c \\\u003c 7% is a major goal in the treatment of type 2 diabetes since this parameter still represents the best predictor of micro and macrovascular complications. However, it is often difficult to maintain this goal because of the progressive deterioration of pancreatic beta-cell function and insulin sensitivity. The progressive nature of type 2 diabetes generally requires a stepwise therapeutic approach starting with lifestyle intervention (diet and increased physical activity). After lifestyle changes have failed, drug therapy is initiated and progressively intensified through the combination of different classes of hypoglycemic agents. Since insulin resistance is recognized as a major factor in the pathogenesis of type 2 diabetes and associated CV risk factors, drugs that improve insulin sensitivity are advised as initial pharmacological therapy. Currently, metformin is recommended as the first-line drug for patients with type 2 diabetes. Great uncertainty exists regarding the best therapeutic option in diabetic patients inadequately controlled with metformin, due to the lack of randomized controlled trials that have directly compared the efficacy of different combination regimens in achieving glycemic goals. The paucity of sound clinical evidence in this area is highlighted in a Consensus Statement from the American Diabetes Association and the European Association for the Study of Diabetes, that suggested either a sulphonylurea (SU) or a thiazolidinediones (TZD) as additional medication to metformin, in the absence of data demonstrating the superiority of one combination over the other. Addition of a SU or a TZD to concomitant metformin results in a substantial improvement in glucose control with a mean reduction in HbA1c of 1-1.5%. However, a direct evaluation of these treatment strategies, within a large clinical trial, would be most appropriate, given their different mechanisms of action, side effects and costs. Indeed, the only direct comparison between a SU and a TZD added to metformin has been obtained in a short-term study (24 weeks), which showed a greater reduction in HbA1c with the association metformin-glibenclamide (- 1.5%) compared with the association metformin-rosiglitazone (-1.1%, \\\u003c0.001). More patients receiving metformin-glibenclamide reached HbA1c \\\u003c7.0 % than did those receiving metformin-rosiglitazone (60% vs. 47%). In addition, a more favorable lipid profile was present in patients treated with metformin-glibenclamide, although this finding has not been confirmed in other studies. However, the short duration of the study precluded evaluation of CV endpoints.\n\nThis lack of information prevents an evidence-based choice between these two treatment options.\n\nIn this respect, several studies are underway to investigate the potential of different glucose-lowering therapies on CV outcomes. With regard to SU, retrospective cohort studies have documented a higher risk of adverse outcomes in patients treated with a SU in monotherapy or in combination with metformin as compared to metformin alone. In the UKPDS, diabetic patients treated with a combination of glibenclamide plus metformin showed an increase in CV mortality compared with other groups of treatment. However, these data derive from a post-hoc analysis and, therefore, should be interpreted with caution. In contrast, the ADOPT study has shown a lower proportion of CV events in the glibenclamide group compared with rosiglitazone and metformin. These conflicting reports underline the need to evaluate the rate of CV events induced by the combination metformin-SU in comparison with other treatment strategies. Regarding TZDs, a recent prospective study (PROACTIVE Study) has compared the efficacy of adding pioglitazone (from 15 to 45 mg/die) or placebo to the standard hypoglycemia therapy in the secondary prevention of CV events in type 2 diabetic patients. Pioglitazone treatment did not significantly affect the primary endpoint, which included all-cause mortality, non-fatal MI, stroke, acute coronary syndrome, endovascular or surgical intervention in the coronary or leg arteries and leg amputation, but significantly reduced the number of patients who experienced the secondary endpoint (all-cause mortality, nonfatal MI and stroke). However, patients treated with pioglitazone had 115 more episodes of heart failure than the placebo group. In addition, weight gain was 4 kg greater with pioglitazone than with placebo, and much greater than that expected on the basis of the improved glycemic control. These conflicting reports support the need for large-scale clinical trials that compare the efficacy of the association of metformin plus a SU vs. metformin plus a TZD on CV outcomes. For these reasons, the Italian Diabetes Society has organized a randomized controlled clinical trial on long term cardiovascular effects of these two therapeutic strategies. The aim of this study is to ascertain whether in patients with type 2 diabetes poorly controlled with metformin in monotherapy, the addition of pioglitazone reduces the rate of cardiovascular events as compared with the addition of a SU. Glucose control, major CV risk factors, safety, tolerability and economic costs with the two therapeutic regimens will also be compared.\n\nDesign: multicentre, randomized, open-label, comparative, parallel-group trial of 48 months duration (PROBE: Prospective Randomized Open Blinded End-Point).\n\nRECRUITMENT WAS TERMINATED IN JANUARY 20147, WITH 3040 PATIENTS ENROLLED. Screening and follow-up took place at several Clinical Units which will work in collaboration with a network of Diabetes Outpatients Clinics all over Italy. All study procedures will be performed by trained study personnel according to a standardized protocol.\n\nAll eligible patients meeting the inclusion criteria, free from any condition listed in the exclusion criteria and giving the informed consent, have been randomized to one of two arms:\n\n* Metformin (2 gr/die) + sulfonylurea\n* Metformin (2 gr/die) + pioglitazone In the group randomized to metformin plus a sulfonylurea the choice between glibenclamide, gliclazide and glimepiride will be left to the study physician following local practices.\n\nParticipating centres were masked to the randomization sequences which were generated at the Epidemiology Unit of the \"Consorzio Mario Negri Sud\" (Dr Nicolucci). Patients entering the trial were allocated to the treatment group upon a telephone call from the clinic to the Epidemiology Unit after verification of all eligibility/exclusion criteria. The randomization sequences were stratified by clinic, gender and previous cardiovascular events.\n\nPatients are seen for clinical follow up after 1, 3 and 6 months from the randomization and then every 6 months unless clinical conditions requiring more frequent medical consultations develop (according to GCP). Telephonic contacts are established with all patients in order to take information on adverse events,on glycaemic control and to modify drugs dosage.\n\nThe metformin dose will remain constant throughout the study; the initial dose of added drug will be 5 mg glibenclamide or 30 mg gliclazide or 2 mg glimepiride for the group randomized to metformin plus SU and 15 mg pioglitazone in the group randomized to metformin plus pioglitazone. If glucose control is unsatisfactory (fasting glucose \\\u003e120mg/dl or post prandial glucose \\\u003e160 mg/dl in more than 50% of home readings over a 8 weeks period), study medications will be uptitrated to the maximal effective daily dose (i.e. 15 mg glibenclamide, 120 mg gliclazide, 6 mg glimepiride, 45 mg pioglitazone). If a HbA1c \\\u003e8.0% is observed at any follow up visit, patients will receive reinforcement of lifestyle education, compliance to study protocol will be assessed and a glycated hemoglobin measurement will be repeated after three months. A confirmed value \\\u003e8.0% despite adherence to maximal doses of study medications for the previous three months, will lead to addiction of a single injection of insulin Glargine bed-time. Insulin titration will be performed on the basis of fasting capillary glycemia according to a pre-defined algorithm. If a HbA1c \\\u003e8.0% is observed at two consecutive follow-up visits 3 months apart, one or more injections of analog insulin will be added. Insulin will be titrated down, according to a pre-specified algorithm, if frequent hypoglycemic episodes occur.\n\nUse of concomitant medications (antihypertensive, lipid-lowering and antiplatelet agents) will be permitted throughout the study, according to Good Clinical Practice Guidelines.\n\nPatients will stop the study medications but will remain in the study if any of the following conditions develops:\n\n* alanine aminotransferase increases 2.5 or more times above baseline on two consecutive occasions (one month apart)\n* signs and symptoms suggestive of heart failure evaluated according to the American Heart Association and the American Diabetes Association consensus on glitazones and heart failure (19).\n* bladder cancer (in that case the study drug will be stopped only in the pioglitazone arm)\n* medical conditions contraindicating oral hypoglycemic treatment and requiring stable insulin treatment.\n\nThe sample size is calculated based on the assumption that the study results would be relevant for the public health point of view in case add-on treatment with pioglitazone proves more effective than add-on sulfonylureas for the management of hyperglycemia and the prevention of the chronic complications of diabetes.\n\nThe sample size is thus estimated to detect with a 80% power of reduction in the risk of events of 20% (HR=0.80; metformin + Pioglitazone vs metformin + SU), with p\\\u003c0.05 (one sided log rank test). Assuming an estimated occurrence rate of the primary end point of 3.5% per annum (24-26) and a 5% loss at follow-up, a total of 3371 patients will be enrolled with the event driven analysis at 498 end point events.\n\nA Clinical Endpoints Committee (CEC) composed of Cardiologists and Specialists in Internal Medicine with vascular expertise will review and adjudicate all potential end points, according to pre-specified criteria. This committee will be blind to the study medication assignment group and independent of the Steering Committee. Side effects (i.e. weight gain, peripheral edema, hypoglycemic episodes, etc.) will be monitored. All adverse events, whether or not attributed to study drugs, will be collected and recorded on the appropriate, ad hoc page(s) of the Case Report Form (CRF). The Data Safety Monitoring Board, composed of clinical trials expertise, will monitor events and side effects and will decide the study discontinuation in the case of a significant difference between the two arms in the rate of the primary endpoint or serious adverse events.\n\nAt baseline and at each follow-up visit (ever six months) the following parameters will be assessed:\n\n* vital signs, anthropometry, check for any new signs/symptoms\n* home glucose readings\n* frequency of hypoglycemic episodes graded by severity.\n* intercurrent illnesses/events, change(s) in use or dose of drugs\n* history of hospitalization for myocardial infarction, stroke, major leg amputation (above ankle), acute coronary syndrome, heart failure, endovascular or surgical intervention on the coronary, leg or carotid arteries)\n* angina or intermittent claudication At baseline and every months safety parameters (ALT, AST, macroematuria) and HbA1c will be evaluated.\n\nAt baseline and every 12 months serum lipids (total cholesterol, HDL cholesterol and triglycerides), microalbuminuria and C Reactive Protein (CRP) will be evaluated.\n\nAt baseline and every 12 months a standard resting ECG (Minnesota coding) will be performed.\n\nAll study investigations will be performed according to a standard protocol described in detail in the operating manual which will be produced by the Coordinating Center in collaboration with the Steering Committee. Prior to study start-up, the investigators will attend training and standardization sessions to reduce inter-observer variability; these sessions will be organized and supervised by the Coordinating Centre. Ad hoc CRFs will be developed to collect information which will be transmitted to the Epidemiology Unit.\n\nThe CRFs will be reviewed and data queries will be produced to correct missing or incorrect data on the CRFs. Periodically a Quality Team (appointed by the Steering Committee) will check the amount of CRFs per centre and produce recalls for centres not sending CRFs. An electronic data base will be created using a standardized procedure of data input.\n\nThe study conduct (i.e. timing, adherence to protocol etc..) at each participating centre will be monitored by regular visits of professional monitors (at the start-up, at the end of the study and twice a year). A Steering Committee will meet to review the study progress every 6 months, and an independent Data and Safety Monitoring Board (DSMB) will monitor safety outcomes throughout the course of the study. This Committee will assess at given intervals the safety data, the critical efficacy endpoints and will recommend whether to continue, modify, or stop the trial. Stringent statistical criteria will be set for early study termination in the event of a clear-cut difference between the treatment groups with respect to all-cause mortality. The DSMB should also recommend termination of the study for other serious safety reasons. The DSMB will meet independently of the Steering Committee.\n\nThe study will be conducted according to Good Clinical Practice (GCP)Guidelines. The protocol will be approved by Ethics Committees or Institutional Review Boards of each centre. Written informed consent will be obtained from all participants before beginning the study.\n\nSeveral clinical centres, one epidemiology unit, and a central laboratory will participate in the study. The Coordinating Centre (Prof Riccardi) will be responsible for preparation of the study protocol together with the Steering Committee and for the preparation of the manual of operations, standardization and training sessions for the field investigators and for the monitoring of study conduct.\n\nThe Epidemiology unit (Dr Nicolucci) will provide a centralized randomization system for the patients allocation to study medications, will be responsible for data managing, creation of an appropriate electronic data base-planned according to the GCP- and for data analyses.\n\nStatistical evaluation of end points will be performed under the responsibility of Prof Giuseppe Gallus (University of Milan) according to a protocol of analysis approved by the Steering Committee.\n\nAdverse events monitoring and analysis will be provided by the Unit of Pharmacovigilance of the Federico II University of Naples (Prof. G. Di Renzo).\n\nPharmacoeconomics evaluation will be provided by the Interdepartmental Centre of Pharmacoeconomy of the Federico II University of Naples (Prof G.L. Mantovani).\n\nRoutine laboratory measurements including fasting glucose, haematology markers, liver enzymes, hepatitis markers, renal function tests, serum beta-human chorionic gonadotropin in premenopausal women will be performed at each centre. A central laboratory participating to an external quality control program will measure glycated hemoglobin (HPLC), standard lipid profile (total cholesterol, HDL cholesterol, triglycerides), macroematuria, microalbuminuria, CRP (ELISA; high sensitivity). Extra samples will be collected and stored (-70 Â°C) for future biochemical analyses. A genetic biobank will be prepared."
+                                                  },
+                            "conditionsModule":  {
+                                                     "conditions":  [
+                                                                        "Type 2 Diabetes Mellitus",
+                                                                        "Cardiovascular Disease"
+                                                                    ],
+                                                     "keywords":  [
+                                                                      "diabetes",
+                                                                      "cardiovascular disease",
+                                                                      "pioglitazone",
+                                                                      "sulphonylurea",
+                                                                      "metformin monotherapy",
+                                                                      "hypoglycemic therapy"
+                                                                  ]
+                                                 },
+                            "designModule":  {
+                                                 "studyType":  "INTERVENTIONAL",
+                                                 "phases":  [
+                                                                "PHASE4"
+                                                            ],
+                                                 "designInfo":  {
+                                                                    "allocation":  "RANDOMIZED",
+                                                                    "interventionModel":  "PARALLEL",
+                                                                    "primaryPurpose":  "TREATMENT",
+                                                                    "maskingInfo":  {
+                                                                                        "masking":  "NONE"
+                                                                                    }
+                                                                },
+                                                 "enrollmentInfo":  {
+                                                                        "count":  3371,
+                                                                        "type":  "ESTIMATED"
+                                                                    }
+                                             },
+                            "armsInterventionsModule":  {
+                                                            "armGroups":  [
+                                                                              {
+                                                                                  "label":  "1",
+                                                                                  "type":  "EXPERIMENTAL",
+                                                                                  "description":  "metformin 2000 mg + pioglitazone 15-45 mg",
+                                                                                  "interventionNames":  [
+                                                                                                            "Drug: add-on pioglitazone"
+                                                                                                        ]
+                                                                              },
+                                                                              {
+                                                                                  "label":  "2",
+                                                                                  "type":  "ACTIVE_COMPARATOR",
+                                                                                  "description":  "metformin 2000 mg + glibenclamide 5-15 mg or metformin 2000 mg + gliclazide 30-120 mg or metformin 2000 mg + glimepiride 2-6 mg",
+                                                                                  "interventionNames":  [
+                                                                                                            "Drug: add-on sulphonylurea"
+                                                                                                        ]
+                                                                              }
+                                                                          ],
+                                                            "interventions":  [
+                                                                                  {
+                                                                                      "type":  "DRUG",
+                                                                                      "name":  "add-on pioglitazone",
+                                                                                      "description":  "participants randomised to this arm will add pioglitazone 15 mg/die to therapy with metformin (2 gr/die)",
+                                                                                      "armGroupLabels":  [
+                                                                                                             "1"
+                                                                                                         ]
+                                                                                  },
+                                                                                  {
+                                                                                      "type":  "DRUG",
+                                                                                      "name":  "add-on sulphonylurea",
+                                                                                      "description":  "participants randomized to this arm will add a sulphonylurea (glibenclamide 5 mg/die; gliclazide 30 mg/die or glimepiride 2 mg/die)to monotherapy with metformin (2 gr/die)",
+                                                                                      "armGroupLabels":  [
+                                                                                                             "2"
+                                                                                                         ]
+                                                                                  }
+                                                                              ]
+                                                        },
+                            "outcomesModule":  {
+                                                   "primaryOutcomes":  [
+                                                                           {
+                                                                               "measure":  "A composite endpoint including: all-causes mortality, non fatal myocardial infarction (MI) - including silent MI- , non fatal stroke, unplanned coronary revascularization",
+                                                                               "timeFrame":  "48 months"
+                                                                           }
+                                                                       ],
+                                                   "secondaryOutcomes":  [
+                                                                             {
+                                                                                 "measure":  "A composite ischemic end point of: sudden death, fatal and non fatal MI (including silent MI), fatal and non fatal stroke, major leg amputation (above the ankle), endovascular or surgical interventions on the coronary, leg or carotid arteries",
+                                                                                 "timeFrame":  "48 months"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "a composite CV endpoint including the primary endpoint plus heart failure, endovascular or surgical intervention on the coronary, leg or carotid arteries, angina, intermittent claudication with an ankle/brachial index \u003c 0.85",
+                                                                                 "timeFrame":  "48 months"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "glycemic control (changes from baseline in HbA1c, time to failure of oral hypoglycaemic therapy, i.e., HBA1c \u003e8.0% on two consecutive occasions three months apart)",
+                                                                                 "timeFrame":  "48 months"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "major cardiovascular risk factors (lipids, blood pressure, microalbuminuria, inflammation markers, waist circumference)",
+                                                                                 "timeFrame":  "48 months"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "development of nephropathy: plasma creatinine increase of 2 times above the baseline value or creatinine clearance reduction of 20ml/min/1. 73m2 or development of microalbuminuria or overt nephropathy (dialysis o plasma creatinine \u003e3,3 mg/dl)",
+                                                                                 "timeFrame":  "48months"
+                                                                             },
+                                                                             {
+                                                                                 "measure":  "events of heart failure evaluated according to the American Heart Association and the American Diabetes Association consensus on glitazones and heart failure",
+                                                                                 "timeFrame":  "48 months"
+                                                                             }
+                                                                         ]
+                                               },
+                            "eligibilityModule":  {
+                                                      "eligibilityCriteria":  "Inclusion Criteria:\n\n* Males and females, age 50-75 years\n* Type 2 diabetes of at least 2 years duration\n* BMI 20-45 Kg/m2\n* Stable treatment for the last two months with metformin in monotherapy (at least 2 gr/die)\n* HbA1c \\\u003e=7.0% and \\\u003c=9.0%\n\nExclusion Criteria:\n\n* Type 1 diabetes\n* Previous treatment with thiazolidinediones in the last six months\n* Contraindication/intolerance to metformin or SUs or TZDs\n* Documented coronary or cerebrovascular events in the previous 3 months\n* Serum creatinine \\\u003e 1.5 mg/dl\n* History of congestive heart failure, NYHA I or higher\n* Chronic use of glucocorticoids\n* Ischemic ulcer or gangrene\n* Liver cirrhosis or severe hepatic dysfunction (ALT increase of 2.5 times the upper normal limit)\n* Pregnancy or breast feeding\n* Cancer, substance abuse, or any health problem that may interfere with the compliance to the study protocol or limit life expectancy",
+                                                      "healthyVolunteers":  false,
+                                                      "sex":  "ALL",
+                                                      "minimumAge":  "50 Years",
+                                                      "maximumAge":  "75 Years",
+                                                      "stdAges":  [
+                                                                      "ADULT",
+                                                                      "OLDER_ADULT"
+                                                                  ]
+                                                  },
+                            "contactsLocationsModule":  {
+                                                            "overallOfficials":  [
+                                                                                     {
+                                                                                         "name":  "Gabriele Riccardi, Professor",
+                                                                                         "affiliation":  "Italian Diabetes Society",
+                                                                                         "role":  "STUDY_CHAIR"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Olga Vaccaro, professor",
+                                                                                         "affiliation":  "\"FedericoII\" University of Naples",
+                                                                                         "role":  "STUDY_DIRECTOR"
+                                                                                     },
+                                                                                     {
+                                                                                         "name":  "Maria Masulli, PhD",
+                                                                                         "affiliation":  "\"Federico II\" University of Naples",
+                                                                                         "role":  "STUDY_DIRECTOR"
+                                                                                     }
+                                                                                 ],
+                                                            "locations":  [
+                                                                              {
+                                                                                  "facility":  "Ospedale Locatelli di Piario",
+                                                                                  "city":  "Seriate",
+                                                                                  "state":  "Bergamo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.68532,
+                                                                                                   "lon":  9.72487
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Hospitaal of Treviglio",
+                                                                                  "city":  "Treviglio",
+                                                                                  "state":  "Bergamo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.52081,
+                                                                                                   "lon":  9.59102
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Hospital of Lanciano",
+                                                                                  "city":  "Lanciano",
+                                                                                  "state":  "Chieti",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.22718,
+                                                                                                   "lon":  14.39024
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedale Casa Sollievo della Sofferenza",
+                                                                                  "city":  "San Giovanni Rotondo",
+                                                                                  "state":  "Foggia",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.70643,
+                                                                                                   "lon":  15.7277
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASL 4 - Chiavarese",
+                                                                                  "city":  "Chiavari",
+                                                                                  "state":  "Genova",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.31771,
+                                                                                                   "lon":  9.32241
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Federico II\"University of Naples",
+                                                                                  "city":  "Naples",
+                                                                                  "state":  "Naples",
+                                                                                  "zip":  "80131",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.85216,
+                                                                                                   "lon":  14.26811
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASL 64",
+                                                                                  "city":  "Eboli",
+                                                                                  "state":  "Salerno",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.61747,
+                                                                                                   "lon":  15.05693
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Presidio Ospedaliero Atri",
+                                                                                  "city":  "Atri",
+                                                                                  "state":  "Teramo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.57642,
+                                                                                                   "lon":  13.98899
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Maggiore\" Hospital",
+                                                                                  "city":  "Chieri",
+                                                                                  "state":  "Turin",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.01054,
+                                                                                                   "lon":  7.82133
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Inrca - Irccs",
+                                                                                  "city":  "Ancona",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.60717,
+                                                                                                   "lon":  13.5103
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "San Donato Hospital",
+                                                                                  "city":  "Arezzo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.46276,
+                                                                                                   "lon":  11.88068
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Bari",
+                                                                                  "city":  "Bari",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.12066,
+                                                                                                   "lon":  16.86982
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedali Riuniti di Bergamo",
+                                                                                  "city":  "Bergamo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.69601,
+                                                                                                   "lon":  9.66721
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Policlinico S. Orsola Malpigli",
+                                                                                  "city":  "Bologna",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.49381,
+                                                                                                   "lon":  11.33875
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Presidio Ospedaliero A.S.RE.Molise",
+                                                                                  "city":  "Campobasso",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.55947,
+                                                                                                   "lon":  14.66737
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Garibaldi di Nesima\" Hospital",
+                                                                                  "city":  "Catania",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  37.49223,
+                                                                                                   "lon":  15.07041
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Mater Domini\" University",
+                                                                                  "city":  "Catanzaro",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  38.88247,
+                                                                                                   "lon":  16.60086
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "M. Bufalini Hospital",
+                                                                                  "city":  "Cesena",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.1391,
+                                                                                                   "lon":  12.24315
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASP",
+                                                                                  "city":  "Cosenza",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  39.2989,
+                                                                                                   "lon":  16.25307
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Arcispedale \"S.Anna\"",
+                                                                                  "city":  "Ferrara",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.83804,
+                                                                                                   "lon":  11.62057
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Ferrara",
+                                                                                  "city":  "Ferrara",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.83804,
+                                                                                                   "lon":  11.62057
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Florence",
+                                                                                  "city":  "Florence",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.77925,
+                                                                                                   "lon":  11.24626
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedali Riuniti",
+                                                                                  "city":  "Foggia",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.45845,
+                                                                                                   "lon":  15.55188
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Genova",
+                                                                                  "city":  "Genova",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.21604,
+                                                                                                   "lon":  11.87211
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASL Latina",
+                                                                                  "city":  "Latina",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.46614,
+                                                                                                   "lon":  12.9043
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Santa Maria Goretti Hospital",
+                                                                                  "city":  "Latina",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.46614,
+                                                                                                   "lon":  12.9043
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Cittadella della Salute\" Hospital",
+                                                                                  "city":  "Lecce",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.35481,
+                                                                                                   "lon":  18.17244
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASL 6",
+                                                                                  "city":  "Livorno",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.54427,
+                                                                                                   "lon":  10.32615
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "San Salvatore Hospital",
+                                                                                  "city":  "LâAquila",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.35055,
+                                                                                                   "lon":  13.39954
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Hospital of Massa",
+                                                                                  "city":  "Massa Carrara",
+                                                                                  "country":  "Italy"
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Matera Hospital",
+                                                                                  "city":  "Matera",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.66599,
+                                                                                                   "lon":  16.60463
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Ospedali Riuniti Papardo-Piemonte\" Hospital",
+                                                                                  "city":  "Messina",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  38.19394,
+                                                                                                   "lon":  15.55256
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Messina",
+                                                                                  "city":  "Messina",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  38.19394,
+                                                                                                   "lon":  15.55256
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Istituto Scientifico San Raffaele",
+                                                                                  "city":  "Milan",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.46427,
+                                                                                                   "lon":  9.18951
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Niguarda CÃ  Grande Hospital",
+                                                                                  "city":  "Milan",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.46427,
+                                                                                                   "lon":  9.18951
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Federico II\" University",
+                                                                                  "city":  "Naples",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.85216,
+                                                                                                   "lon":  14.26811
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Second University",
+                                                                                  "city":  "Naples",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.85216,
+                                                                                                   "lon":  14.26811
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Complesso Sociosanitario dei Colli",
+                                                                                  "city":  "Padua",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.40797,
+                                                                                                   "lon":  11.88586
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Padua",
+                                                                                  "city":  "Padua",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.40797,
+                                                                                                   "lon":  11.88586
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Palermo",
+                                                                                  "city":  "Palermo",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  38.1166,
+                                                                                                   "lon":  13.3636
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Parma",
+                                                                                  "city":  "Parma",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.79935,
+                                                                                                   "lon":  10.32618
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Perugia",
+                                                                                  "city":  "Perugia",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.1122,
+                                                                                                   "lon":  12.38878
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Civil Hospital",
+                                                                                  "city":  "Pescara",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.4584,
+                                                                                                   "lon":  14.20283
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedale Gugliemo da Saliceto",
+                                                                                  "city":  "Piacenza",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.05242,
+                                                                                                   "lon":  9.69342
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Pisa",
+                                                                                  "city":  "Pisa",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.70853,
+                                                                                                   "lon":  10.4036
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Spedali Riuniti di Pistoia",
+                                                                                  "city":  "Pistoia",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.93064,
+                                                                                                   "lon":  10.92365
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "ASP",
+                                                                                  "city":  "Potenza",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  40.64175,
+                                                                                                   "lon":  15.80794
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Praia a Mare Hospital",
+                                                                                  "city":  "Praia a Mare",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  39.8941,
+                                                                                                   "lon":  15.78421
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Operative Unit of Diabetologia - ASL 4",
+                                                                                  "city":  "Prato",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.8805,
+                                                                                                   "lon":  11.09699
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Ravenna",
+                                                                                  "city":  "Ravenna",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.41344,
+                                                                                                   "lon":  12.20121
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedale Infermi",
+                                                                                  "city":  "Rimini",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.05755,
+                                                                                                   "lon":  12.56528
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Ospedale Pertini",
+                                                                                  "city":  "Roma",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.99364,
+                                                                                                   "lon":  11.10642
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Policlinico di Tor Vergata",
+                                                                                  "city":  "Roma",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  44.99364,
+                                                                                                   "lon":  11.10642
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Sant\u0027Andrea Hospital",
+                                                                                  "city":  "Rome",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  41.89193,
+                                                                                                   "lon":  12.51133
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "University of Siena",
+                                                                                  "city":  "Siena",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  43.31822,
+                                                                                                   "lon":  11.33064
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"San Matteo degli Infermi\" Hospital",
+                                                                                  "city":  "Spoleto",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  42.74071,
+                                                                                                   "lon":  12.73899
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"Molinette\" Hospital",
+                                                                                  "city":  "Turin",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.07049,
+                                                                                                   "lon":  7.68682
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Azienda Ospedaliero Universitaria \" S.Maria della Misericordia \"",
+                                                                                  "city":  "Udine",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  46.0693,
+                                                                                                   "lon":  13.23715
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Hopital of Gallarate",
+                                                                                  "city":  "Varese",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.82058,
+                                                                                                   "lon":  8.82511
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "\"G. Fracastoro\" Civil Hospital",
+                                                                                  "city":  "Verona",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.43854,
+                                                                                                   "lon":  10.9938
+                                                                                               }
+                                                                              },
+                                                                              {
+                                                                                  "facility":  "Civil Hospital",
+                                                                                  "city":  "Verona",
+                                                                                  "country":  "Italy",
+                                                                                  "geoPoint":  {
+                                                                                                   "lat":  45.43854,
+                                                                                                   "lon":  10.9938
+                                                                                               }
+                                                                              }
+                                                                          ]
+                                                        },
+                            "referencesModule":  {
+                                                     "references":  [
+                                                                        {
+                                                                            "pmid":  "23173143",
+                                                                            "type":  "BACKGROUND",
+                                                                            "citation":  "Vaccaro O, Masulli M, Bonora E, Del Prato S, Nicolucci A, Rivellese AA, Riccardi G; TOSCA.IT Study Group. The TOSCA.IT trial: a study designed to evaluate the effect of pioglitazone versus sulfonylureas on cardiovascular disease in type 2 diabetes. Diabetes Care. 2012 Dec;35(12):e82. doi: 10.2337/dc12-0954. No abstract available."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "23063367",
+                                                                            "type":  "BACKGROUND",
+                                                                            "citation":  "Vaccaro O, Masulli M, Bonora E, Del Prato S, Giorda CB, Maggioni AP, Mocarelli P, Nicolucci A, Rivellese AA, Squatrito S, Riccardi G; TOSCA.IT study group (Thiazolidinediones Or Sulphonylureas and Cardiovascular Accidents. Intervention Trial). Addition of either pioglitazone or a sulfonylurea in type 2 diabetic patients inadequately controlled with metformin alone: impact on cardiovascular events. A randomized controlled trial. Nutr Metab Cardiovasc Dis. 2012 Nov;22(11):997-1006. doi: 10.1016/j.numecd.2012.09.003. Epub 2012 Oct 11."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "38558269",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Della Pepa G, Carli F, Sabatini S, Pezzica S, Russo M, Vitale M, Masulli M, Riccardi G, Rivellese AA, Vaccaro O, Bozzetto L, Gastaldelli A. Clusters of adipose tissue dysfunction in adults with type 2 diabetes identify those with worse lipidomic profile despite similar glycaemic control. Diabetes Metab Res Rev. 2024 May;40(4):e3798. doi: 10.1002/dmrr.3798."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "33624040",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Masulli M, Lucisano G, Bonora E, Del Prato S, Rivellese AA, Signorini S, Mocarelli P, Riccardi G, Vaccaro O, Nicolucci A; TOSCA.IT Investigators. A few clinical features improve the prediction of mortality and cardiovascular outcomes in patients with type 2 diabetes. Eur J Prev Cardiol. 2022 Feb 9;28(18):e1-e3. doi: 10.1093/eurjpc/zwaa002. No abstract available."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "32783395",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Masulli M, Della Pepa G, Cocozza S, Capasso M, Pignataro P, Vitale M, Gastaldelli A, Russo M, Dolce P, Riccardi G, Rivellese AA, Vaccaro O. The Pro12Ala polymorphism of PPARgamma2 modulates beta cell function and failure to oral glucose-lowering drugs in patients with type 2 diabetes. Diabetes Metab Res Rev. 2021 Mar;37(3):e3392. doi: 10.1002/dmrr.3392. Epub 2020 Sep 2."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "30740640",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Sartore G, Chilelli NC, Seraglia R, Ragazzi E, Marin R, Roverso M, Cosma C, Vaccaro O, Burlina S, Lapolla A. Long-term effect of pioglitazone vs glimepiride on lipoprotein oxidation in patients with type 2 diabetes: a prospective randomized study. Acta Diabetol. 2019 May;56(5):505-513. doi: 10.1007/s00592-018-01278-2. Epub 2019 Feb 10."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "28917544",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Vaccaro O, Masulli M, Nicolucci A, Bonora E, Del Prato S, Maggioni AP, Rivellese AA, Squatrito S, Giorda CB, Sesti G, Mocarelli P, Lucisano G, Sacco M, Signorini S, Cappellini F, Perriello G, Babini AC, Lapolla A, Gregori G, Giordano C, Corsi L, Buzzetti R, Clemente G, Di Cianni G, Iannarelli R, Cordera R, La Macchia O, Zamboni C, Scaranna C, Boemi M, Iovine C, Lauro D, Leotta S, Dall\u0027Aglio E, Cannarsa E, Tonutti L, Pugliese G, Bossi AC, Anichini R, Dotta F, Di Benedetto A, Citro G, Antenucci D, Ricci L, Giorgino F, Santini C, Gnasso A, De Cosmo S, Zavaroni D, Vedovato M, Consoli A, Calabrese M, di Bartolo P, Fornengo P, Riccardi G; Thiazolidinediones Or Sulfonylureas Cardiovascular Accidents Intervention Trial (TOSCA.IT) study group; Italian Diabetes Society. Effects on the incidence of cardiovascular events of the addition of pioglitazone versus sulfonylureas in patients with type 2 diabetes inadequately controlled with metformin (TOSCA.IT): a randomised, multicentre trial. Lancet Diabetes Endocrinol. 2017 Nov;5(11):887-897. doi: 10.1016/S2213-8587(17)30317-0. Epub 2017 Sep 13."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "27890487",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Vitale M, Vaccaro O, Masulli M, Bonora E, Del Prato S, Giorda CB, Nicolucci A, Squatrito S, Auciello S, Babini AC, Bani L, Buzzetti R, Cannarsa E, Cignarelli M, Cigolini M, Clemente G, Cocozza S, Corsi L, D\u0027Angelo F, Dall\u0027Aglio E, Di Cianni G, Fontana L, Gregori G, Grioni S, Giordano C, Iannarelli R, Iovine C, Lapolla A, Lauro D, Laviola L, Mazzucchelli C, Signorini S, Tonutti L, Trevisan R, Zamboni C, Riccardi G, Rivellese AA; TOSCA.IT Study Group. Polyphenol intake and cardiovascular risk factors in a population with type 2 diabetes: The TOSCA.IT study. Clin Nutr. 2017 Dec;36(6):1686-1692. doi: 10.1016/j.clnu.2016.11.002. Epub 2016 Nov 14."
+                                                                        },
+                                                                        {
+                                                                            "pmid":  "27212622",
+                                                                            "type":  "DERIVED",
+                                                                            "citation":  "Vitale M, Masulli M, Cocozza S, Anichini R, Babini AC, Boemi M, Bonora E, Buzzetti R, Carpinteri R, Caselli C, Ceccarelli E, Cignarelli M, Citro G, Clemente G, Consoli A, Corsi L, De Gregorio A, Di Bartolo P, Di Cianni G, Fontana L, Garofolo M, Giorda CB, Giordano C, Grioni S, Iovine C, Longhitano S, Mancastroppa G, Mazzucchelli C, Montani V, Mori M, Perriello G, Rinaldi ME, Ruffo MC, Salvi L, Sartore G, Scaranna C, Tonutti L, Zamboni C, Zogheri A, Krogh V, Cappellini F, Signorini S, Riccardi G, Vaccaro O; TOSCA.IT Study Group. Sex differences in food choices, adherence to dietary recommendations and plasma lipid profile in type 2 diabetes - The TOSCA.IT study. Nutr Metab Cardiovasc Dis. 2016 Oct;26(10):879-85. doi: 10.1016/j.numecd.2016.04.006. Epub 2016 Apr 16."
+                                                                        }
+                                                                    ]
+                                                 }
+                        },
+    "derivedSection":  {
+                           "miscInfoModule":  {
+                                                  "versionHolder":  "2026-08-24"
+                                              },
+                           "conditionBrowseModule":  {
+                                                         "meshes":  [
+                                                                        {
+                                                                            "id":  "D003924",
+                                                                            "term":  "Diabetes Mellitus, Type 2"
+                                                                        },
+                                                                        {
+                                                                            "id":  "D002318",
+                                                                            "term":  "Cardiovascular Diseases"
+                                                                        },
+                                                                        {
+                                                                            "id":  "D003920",
+                                                                            "term":  "Diabetes Mellitus"
+                                                                        }
+                                                                    ],
+                                                         "ancestors":  [
+                                                                           {
+                                                                               "id":  "D044882",
+                                                                               "term":  "Glucose Metabolism Disorders"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D008659",
+                                                                               "term":  "Metabolic Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D009750",
+                                                                               "term":  "Nutritional and Metabolic Diseases"
+                                                                           },
+                                                                           {
+                                                                               "id":  "D004700",
+                                                                               "term":  "Endocrine System Diseases"
+                                                                           }
+                                                                       ]
+                                                     }
+                       },
+    "hasResults":  false
+}
